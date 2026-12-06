@@ -1,0 +1,7 @@
+name=PokeMini
+game=1
+audio=2
+gameview=1
+row=games
+root=1
+needs=devices

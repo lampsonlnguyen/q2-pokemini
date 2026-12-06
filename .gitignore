@@ -1,0 +1,10 @@
+/deps/
+/dist/
+/build/
+*.o
+*.a
+*.min
+*.eep
+*.srm
+*.state*
+update.tar

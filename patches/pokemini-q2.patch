@@ -1,0 +1,45 @@
+diff --git a/libretro/libretro.c b/libretro/libretro.c
+index 1f8b3c2..3db5ed2 100644
+--- a/libretro/libretro.c
++++ b/libretro/libretro.c
+@@ -1277,7 +1277,19 @@ bool retro_load_game(const struct retro_game_info *game)
+ 	MinxAudio_ChangeEngine(CommandLine.sound); // enable sound
+ 	
+ 	if (!(passed = PokeMini_LoadMINFileXPLATFORM(game->size, (uint8_t*)game->data))) // returns 1 on completion,0 on error
++	{
++#ifdef Q2_POKEMINI
++		/* Q2: a bad cartridge is an error the frontend reports, not a crash */
++		PokeMini_VideoPalette_Free();
++		PokeMini_Destroy();
++		if (video_buffer) free(video_buffer);
++		video_buffer = NULL;
++		DeinitialiseAudio();
++		return false;
++#else
+ 		abort();
++#endif
++	}
+ 	
+ 	// Load EEPROM
+ 	MinxIO_FormatEEPROM();
+@@ -1296,6 +1308,20 @@ bool retro_load_game(const struct retro_game_info *game)
+ 
+ ///////////////////////////////////////////////////////////
+ 
++#ifdef Q2_POKEMINI
++/* Q2: write the EEPROM (the cartridge's saves) when a game has changed it, so a save survives
++ * the card app being killed. The frontend calls it every few seconds while a game runs. */
++bool pokemini_q2_flush_eeprom(void)
++{
++	if (!PokeMini_EEPROMWritten || !StringIsSet(CommandLine.eeprom_file))
++		return false;
++	PokeMini_EEPROMWritten = 0;
++	return PokeMini_SaveEEPROMFile(CommandLine.eeprom_file) != 0;
++}
++#endif
++
++///////////////////////////////////////////////////////////
++
+ bool retro_load_game_special(unsigned game_type, const struct retro_game_info *info, size_t num_info)
+ {
+ 	return false;
