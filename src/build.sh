@@ -15,7 +15,7 @@ src=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 version=$(tr -d '\r\n' < "$src/../VERSION" 2>/dev/null || echo dev)
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
-for unit in main cover slot library_paths platform crt-q2; do
+for unit in main q2_lang cover slot library_paths platform crt-q2; do
     "$CC_Q2" --target=mipsel-linux-gnu --sysroot="$SYSROOT" \
         -isystem "$SYSROOT/usr/include/mipsel-linux-gnu" -I"$POKEMINI/libretro/libretro-common/include" \
         -march=mips32r2 -mabi=32 -mfp64 -mnan=2008 -mabs=2008 -ffunction-sections -fdata-sections \
@@ -23,7 +23,7 @@ for unit in main cover slot library_paths platform crt-q2; do
 done
 "$LD_Q2" -m elf32ltsmip -e __start --dynamic-linker /lib/ld-linux-mipsn8.so.1 \
     --image-base=0x400000 -z noexecstack --hash-style=sysv --build-id=none --gc-sections -s \
-    -o "$out" "$tmp/crt-q2.o" "$tmp/main.o" "$tmp/cover.o" "$tmp/slot.o" "$tmp/library_paths.o" "$tmp/platform.o" \
+    -o "$out" "$tmp/crt-q2.o" "$tmp/main.o" "$tmp/q2_lang.o" "$tmp/cover.o" "$tmp/slot.o" "$tmp/library_paths.o" "$tmp/platform.o" \
     "$CORE" \
     "$SYSROOT/lib/libc.so.6" "$SYSROOT/lib/libm.so.6" "$SYSROOT/lib/libdl.so.2" \
     "$SYSROOT/lib/libpthread.so.0" "$SYSROOT/lib/libasound.so.2" \

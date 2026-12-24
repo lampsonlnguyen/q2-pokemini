@@ -102,3 +102,8 @@ Physical Q2 testing is done separately.
 PokeMini is GPLv3 (`deps/pokemini/LICENSE`), so the built player is distributed under GPLv3. The
 frontend's own code is GPL-2.0-or-later (`COPYING`). The Exo 2 font is under the SIL Open Font
 License (`fonts/OFL-Exo2.txt`). The release includes the matching source archive.
+
+## Languages
+
+The menus show the language Q2 Pod is set to, in 33 languages. The translations are part of the app; see
+[lang/README.md](lang/README.md) to correct one.

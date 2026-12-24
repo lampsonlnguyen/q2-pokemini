@@ -1,0 +1,161 @@
+# Українська
+  (current)	  (current)	  (*)
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  непрозорість %d%%
+%s: %s	%s: %s	%s: %s
+Assign action	Assign action	Призначити дію
+Audio	Audio	Звук
+Back	Back	Назад
+Back to emulator menu	Back to emulator menu	Назад
+Blue	Blue	Синя
+Browse	Browse	Огляд
+Cancel	Cancel	Скасувати
+Centre	Centre	Центр
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Виберіть дію кнопки
+Choose next overlay	Choose next overlay	Наступна кнопка
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Виберіть кнопки для гри
+Close this game before deleting it	Close this game before deleting it	Спершу закрийте цю гру
+Confirm deletion	Confirm deletion	Видалити ROM?
+Continue to confirmation	Continue to confirmation	Продовжити
+Copy .min ROMs to .emuhub/ROMs/pokemini.	Copy .min ROMs to .emuhub/ROMs/pokemini.	Скопіюйте ігри в: .emuhub/ROMs/pokemini
+Could not delete the ROM	Could not delete the ROM	Не вдалося видалити
+Could not enable Q2 music on the card	Could not enable Q2 music on the card	Звук недоступний
+Could not load slot %02d	Could not load slot %02d	Не вдалося завантажити: слот %02d
+Could not open Q2 Now Playing	Could not open Q2 Now Playing	Звук недоступний
+Could not open game audio	Could not open game audio	Звук недоступний
+Could not open this ROM	Could not open this ROM	Не вдалося відкрити гру
+Could not preserve the current game	Could not preserve the current game	Не вдалося зберегти
+Could not request Q2 audio	Could not request Q2 audio	Звук недоступний
+Could not restore game audio on the card	Could not restore game audio on the card	Звук недоступний
+Could not save Favorites	Could not save Favorites	Не вдалося зберегти
+Could not save app settings	Could not save app settings	Не вдалося зберегти
+Could not save control layout	Could not save control layout	Не вдалося зберегти
+Could not save slot %02d	Could not save slot %02d	Не вдалося зберегти: слот %02d
+Could not set force-close shortcut	Could not set force-close shortcut	Не вдалося зберегти
+Could not write in-game save	Could not write in-game save	Не вдалося зберегти
+Crop to fill	Crop to fill	Обрізати
+Default	Default	Типова
+Default controls restored	Default controls restored	Керування скинуто
+Delete ROM	Delete ROM	Видалити ROM
+Delete ROM and save data	Delete ROM and save data	Видалити ROM + збережені стани
+Delete ROM only	Delete ROM only	Видалити ROM
+Delete ROM?	Delete ROM?	Видалити ROM?
+Display and controls	Display and controls	Екран і керування
+Done	Done	Готово
+Down	Down	Вниз
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Перетягніть кнопку або виберіть
+Empty slot	Empty slot	Порожній слот
+Emulator Menu	Emulator Menu	Меню
+Exit	Exit	Вийти
+Exit PokeMini, back out of Games, then reopen it	Exit PokeMini, back out of Games, then reopen it	Закрийте й відкрийте застосунок
+Exit to Q2-Pod	Exit to Q2-Pod	Вийти в Q2 Pod
+Fade +	Fade +	Непрозор. +
+Fade -	Fade -	Непрозор. -
+Fast-forward: Off	Fast-forward: Off	Прискорення: Вимкнено
+Fast-forward: On	Fast-forward: On	Прискорення: Увімкнено
+Favorites	Favorites	Вибране
+Filter: LCD dot matrix	Filter: LCD dot matrix	Фільтр: LCD
+Filter: Nearest	Filter: Nearest	Фільтр: Nearest
+Filter: Sharp Bilinear	Filter: Sharp Bilinear	Фільтр: Чітко
+Force close: Hold Return + Centre	Force close: Hold Return + Centre	Примусово закрити: Тримати Назад + Центр
+Force close: Off	Force close: Off	Примусово закрити: Вимкнено
+Game audio	Game audio	Звук гри
+Game audio (on)	Game audio (on)	Звук гри (увімкнено)
+Game audio is selected	Game audio is selected	Звук гри
+Game volume +	Game volume +	Звук гри +
+Game volume -	Game volume -	Звук гри -
+Game volume: %d%%	Game volume: %d%%	Звук гри: %d%%
+Green	Green	Зелена
+Integer Scale	Integer Scale	Цілий масштаб
+LCD dot matrix	LCD dot matrix	LCD
+LCD palette: %s	LCD palette: %s	Палітра: %s
+Last played	Last played	Нещодавні
+Launch: Resume latest save state	Launch: Resume latest save state	З останнього збереження
+Launch: Start normally	Launch: Start normally	Звичайний запуск
+Left	Left	Лівий
+Library options	Library options	Медіатека
+Library settings and games	Library settings and games	Налаштування
+Library: Cover Flow	Library: Cover Flow	Медіатека: Cover Flow
+Library: List view	Library: List view	Медіатека: Список
+Load	Load	Завантажити стан
+Load slot %02d?	Load slot %02d?	Завантажити стан: %02d?
+Load state	Load state	Завантажити стан
+Loaded slot %02d	Loaded slot %02d	Завантажено: слот %02d
+Loading...	Loading...	Завантаження...
+Menu	Menu	Меню
+Monochrome	Monochrome	Монохромна
+Move, resize, or fade buttons	Move, resize, or fade buttons	Перемістити кнопки
+Nearest	Nearest	Nearest
+Next	Next	Далі
+Next page	Next page	Далі
+Next slot	Next slot	Слот +
+No favorites yet	No favorites yet	Ще немає обраного
+No recently played games	No recently played games	Немає недавніх ігор
+Not enough memory to add Favorite	Not enough memory to add Favorite	Бракує пам'яті
+Not enough memory to load Favorites	Not enough memory to load Favorites	Бракує пам'яті
+Not enough memory to load play history	Not enough memory to load play history	Бракує пам'яті
+Not enough memory to record play history	Not enough memory to record play history	Бракує пам'яті
+Not enough memory to refresh ROM library	Not enough memory to refresh ROM library	Бракує пам'яті
+Not enough memory to save play history	Not enough memory to save play history	Бракує пам'яті
+Off	Off	Вимкнено
+On	On	Увімкнено
+Original aspect	Original aspect	Вихідний розмір
+Overwrite	Overwrite	Перезаписати
+Overwrite slot %02d?	Overwrite slot %02d?	Перезаписати: слот %02d?
+Physical buttons	Physical buttons	Кнопки
+Picture: %s	Picture: %s	Зображення: %s
+Play	Play	Грати
+Play/Pause	Play/Pause	Грати/Пауза
+Previous	Previous	Попередня
+Previous game restarted after ROM error	Previous game restarted after ROM error	Не вдалося відкрити гру
+Previous page	Previous page	Попередня
+Previous slot	Previous slot	Слот -
+Q2 Now Playing	Q2 Now Playing	Зараз грає
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	Звук недоступний
+Q2 audio request timed out	Q2 audio request timed out	Звук недоступний
+Q2 music	Q2 music	Музика Q2
+Q2 music (on)	Q2 music (on)	Музика Q2 (увімкнено)
+Q2 music is selected	Q2 music is selected	Музика Q2
+ROM and save data deleted	ROM and save data deleted	ROM видалено
+ROM deleted. Saves kept	ROM deleted. Saves kept	ROM видалено
+ROM deleted. Some related files were kept	ROM deleted. Some related files were kept	ROM видалено
+ROM library	ROM library	Медіатека
+Recent	Recent	Нещодавні
+Red	Red	Червона
+Refresh ROMs and covers	Refresh ROMs and covers	Оновити бібліотеку
+Reset controls	Reset controls	Скинути керування
+Resume	Resume	Продовжити
+Return	Return	Назад
+Right	Right	Правий
+Save	Save	Зберегти
+Save data will be kept.	Save data will be kept.	Збереження залишаться
+Save state	Save state	Зберегти стан
+Save state unreadable. Started normally.	Save state unreadable. Started normally.	Не вдалося завантажити
+Save states	Save states	Збережені стани
+Saved	Saved	Збережено
+Saved to slot %02d	Saved to slot %02d	Збережено: слот %02d
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Колесо і Центр або дотик
+Shake	Shake	Струсити
+Sharp Bilinear	Sharp Bilinear	Чітко
+Size +	Size +	Розмір +
+Size -	Size -	Розмір -
+Slot %02d of %d	Slot %02d of %d	Слот %02d / %d
+Sort: %s	Sort: %s	%s
+Speed: %dx	Speed: %dx	Швидкість: %dx
+Stretch to fill	Stretch to fill	Розтягнути
+Swipe down to browse your games.	Swipe down to browse your games.	Проведіть вниз, щоб побачити ігри
+Switching output...	Switching output...	Перемикання...
+System	System	Система
+Tap a game's heart to add it here.	Tap a game's heart to add it here.	Торкніться серця гри
+This also removes its EEPROM save and states.	This also removes its EEPROM save and states.	Збереження теж буде видалено
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	Збережений стан буде замінено
+This slot is empty	This slot is empty	Порожній слот
+Title (A-Z)	Title (A-Z)	Назва (A-Z)
+Touch button	Touch button	Сенсорні кнопки
+Touch buttons	Touch buttons	Сенсорні кнопки
+Unassigned	Unassigned	Не призначено
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	Незбережене буде втрачено
+Up	Up	Вгору
+Use the wheel and Centre, or tap an option.	Use the wheel and Centre, or tap an option.	Колесо і Центр або дотик
+Waiting for Q2 audio. You can exit if it does not respond.	Waiting for Q2 audio. You can exit if it does not respond.	Перемикання...
+[ ] Also delete save data	[ ] Also delete save data	[ ] Видалити й збереження
+[x] Also delete save data	[x] Also delete save data	[x] Видалити й збереження

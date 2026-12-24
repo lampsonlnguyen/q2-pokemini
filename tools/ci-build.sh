@@ -16,6 +16,10 @@ CORE="$PWD/build/pokemini.a" sh src/build.sh dist/.pokemini/q2-pokemini
 chmod 755 dist/.pokemini/q2-pokemini
 # The cartridge-insert scene (tools/make-slot-scene.py) and the icons (tools/icon.py).
 cp art/slot-pm.q2s art/icon.png art/icon-40.png dist/.pokemini/
+# The languages Q2 Pod can be set to (tools/langpack.py).
+python3 tools/langpack.py check
+mkdir -p dist/.pokemini/lang
+cp lang/*.q2l dist/.pokemini/lang/
 mkdir -p dist/.pokemini/licenses
 cp COPYING dist/.pokemini/licenses/PokeMini-Q2-COPYING
 cp deps/pokemini/LICENSE dist/.pokemini/licenses/PokeMini-LICENSE

@@ -1,0 +1,161 @@
+# Čeština
+  (current)	  (current)	  (*)
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  krytí %d%%
+%s: %s	%s: %s	%s: %s
+Assign action	Assign action	Přiřadit akci
+Audio	Audio	Zvuk
+Back	Back	Zpět
+Back to emulator menu	Back to emulator menu	Zpět
+Blue	Blue	Modrá
+Browse	Browse	Procházet
+Cancel	Cancel	Zrušit
+Centre	Centre	Střed
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Vyberte, co tlačítko dělá
+Choose next overlay	Choose next overlay	Další tlačítko
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Vyberte tlačítka zobrazená ve hře
+Close this game before deleting it	Close this game before deleting it	Nejprve zavřete tuto hru
+Confirm deletion	Confirm deletion	Smazat ROM?
+Continue to confirmation	Continue to confirmation	Pokračovat
+Copy .min ROMs to .emuhub/ROMs/pokemini.	Copy .min ROMs to .emuhub/ROMs/pokemini.	Zkopírujte hry do: .emuhub/ROMs/pokemini
+Could not delete the ROM	Could not delete the ROM	Nelze smazat
+Could not enable Q2 music on the card	Could not enable Q2 music on the card	Zvuk není dostupný
+Could not load slot %02d	Could not load slot %02d	Nelze načíst: pozice %02d
+Could not open Q2 Now Playing	Could not open Q2 Now Playing	Zvuk není dostupný
+Could not open game audio	Could not open game audio	Zvuk není dostupný
+Could not open this ROM	Could not open this ROM	Hru nelze otevřít
+Could not preserve the current game	Could not preserve the current game	Nelze uložit
+Could not request Q2 audio	Could not request Q2 audio	Zvuk není dostupný
+Could not restore game audio on the card	Could not restore game audio on the card	Zvuk není dostupný
+Could not save Favorites	Could not save Favorites	Nelze uložit
+Could not save app settings	Could not save app settings	Nelze uložit
+Could not save control layout	Could not save control layout	Nelze uložit
+Could not save slot %02d	Could not save slot %02d	Nelze uložit: pozice %02d
+Could not set force-close shortcut	Could not set force-close shortcut	Nelze uložit
+Could not write in-game save	Could not write in-game save	Nelze uložit
+Crop to fill	Crop to fill	Oříznout
+Default	Default	Výchozí
+Default controls restored	Default controls restored	Ovládání obnoveno
+Delete ROM	Delete ROM	Smazat ROM
+Delete ROM and save data	Delete ROM and save data	Smazat ROM + uložené stavy
+Delete ROM only	Delete ROM only	Smazat ROM
+Delete ROM?	Delete ROM?	Smazat ROM?
+Display and controls	Display and controls	Obraz a ovládání
+Done	Done	Hotovo
+Down	Down	Dolů
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Přetáhněte tlačítko nebo vyberte
+Empty slot	Empty slot	Prázdná pozice
+Emulator Menu	Emulator Menu	Nabídka
+Exit	Exit	Ukončit
+Exit PokeMini, back out of Games, then reopen it	Exit PokeMini, back out of Games, then reopen it	Zavřete a znovu otevřete aplikaci
+Exit to Q2-Pod	Exit to Q2-Pod	Zpět do Q2 Pod
+Fade +	Fade +	Krytí +
+Fade -	Fade -	Krytí -
+Fast-forward: Off	Fast-forward: Off	Zrychlení: Vyp.
+Fast-forward: On	Fast-forward: On	Zrychlení: Zap.
+Favorites	Favorites	Oblíbené
+Filter: LCD dot matrix	Filter: LCD dot matrix	Filtr: LCD
+Filter: Nearest	Filter: Nearest	Filtr: Nearest
+Filter: Sharp Bilinear	Filter: Sharp Bilinear	Filtr: Ostrý
+Force close: Hold Return + Centre	Force close: Hold Return + Centre	Vynutit zavření: Držet Zpět + Střed
+Force close: Off	Force close: Off	Vynutit zavření: Vyp.
+Game audio	Game audio	Zvuk hry
+Game audio (on)	Game audio (on)	Zvuk hry (zap.)
+Game audio is selected	Game audio is selected	Zvuk hry
+Game volume +	Game volume +	Zvuk hry +
+Game volume -	Game volume -	Zvuk hry -
+Game volume: %d%%	Game volume: %d%%	Zvuk hry: %d%%
+Green	Green	Zelená
+Integer Scale	Integer Scale	Celočíselně
+LCD dot matrix	LCD dot matrix	LCD
+LCD palette: %s	LCD palette: %s	Paleta: %s
+Last played	Last played	Nedávno hrané
+Launch: Resume latest save state	Launch: Resume latest save state	Poslední uložená pozice
+Launch: Start normally	Launch: Start normally	Spustit normálně
+Left	Left	Levý
+Library options	Library options	Knihovna
+Library settings and games	Library settings and games	Nastavení
+Library: Cover Flow	Library: Cover Flow	Knihovna: Cover Flow
+Library: List view	Library: List view	Knihovna: Seznam
+Load	Load	Načíst stav
+Load slot %02d?	Load slot %02d?	Načíst stav: %02d?
+Load state	Load state	Načíst stav
+Loaded slot %02d	Loaded slot %02d	Načteno: pozice %02d
+Loading...	Loading...	Načítání...
+Menu	Menu	Nabídka
+Monochrome	Monochrome	Černobílá
+Move, resize, or fade buttons	Move, resize, or fade buttons	Přesunout tlačítka
+Nearest	Nearest	Nearest
+Next	Next	Další
+Next page	Next page	Další
+Next slot	Next slot	Pozice +
+No favorites yet	No favorites yet	Zatím žádné oblíbené
+No recently played games	No recently played games	Žádné nedávné hry
+Not enough memory to add Favorite	Not enough memory to add Favorite	Málo paměti
+Not enough memory to load Favorites	Not enough memory to load Favorites	Málo paměti
+Not enough memory to load play history	Not enough memory to load play history	Málo paměti
+Not enough memory to record play history	Not enough memory to record play history	Málo paměti
+Not enough memory to refresh ROM library	Not enough memory to refresh ROM library	Málo paměti
+Not enough memory to save play history	Not enough memory to save play history	Málo paměti
+Off	Off	Vyp.
+On	On	Zap.
+Original aspect	Original aspect	Původní velikost
+Overwrite	Overwrite	Přepsat
+Overwrite slot %02d?	Overwrite slot %02d?	Přepsat: pozice %02d?
+Physical buttons	Physical buttons	Tlačítka
+Picture: %s	Picture: %s	Obraz: %s
+Play	Play	Hrát
+Play/Pause	Play/Pause	Přehrát/Pauza
+Previous	Previous	Předchozí
+Previous game restarted after ROM error	Previous game restarted after ROM error	Hru nelze otevřít
+Previous page	Previous page	Předchozí
+Previous slot	Previous slot	Pozice -
+Q2 Now Playing	Q2 Now Playing	Právě hraje
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	Zvuk není dostupný
+Q2 audio request timed out	Q2 audio request timed out	Zvuk není dostupný
+Q2 music	Q2 music	Hudba Q2
+Q2 music (on)	Q2 music (on)	Hudba Q2 (zap.)
+Q2 music is selected	Q2 music is selected	Hudba Q2
+ROM and save data deleted	ROM and save data deleted	ROM smazána
+ROM deleted. Saves kept	ROM deleted. Saves kept	ROM smazána
+ROM deleted. Some related files were kept	ROM deleted. Some related files were kept	ROM smazána
+ROM library	ROM library	Knihovna
+Recent	Recent	Nedávné
+Red	Red	Červená
+Refresh ROMs and covers	Refresh ROMs and covers	Obnovit knihovnu
+Reset controls	Reset controls	Obnovit ovládání
+Resume	Resume	Pokračovat
+Return	Return	Zpět
+Right	Right	Pravý
+Save	Save	Uložit
+Save data will be kept.	Save data will be kept.	Uložené pozice zůstanou
+Save state	Save state	Uložit stav
+Save state unreadable. Started normally.	Save state unreadable. Started normally.	Nelze načíst
+Save states	Save states	Uložené stavy
+Saved	Saved	Uloženo
+Saved to slot %02d	Saved to slot %02d	Uloženo: pozice %02d
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Použijte kolečko a Střed, nebo klepněte
+Shake	Shake	Zatřást
+Sharp Bilinear	Sharp Bilinear	Ostrý
+Size +	Size +	Velikost +
+Size -	Size -	Velikost -
+Slot %02d of %d	Slot %02d of %d	Pozice %02d / %d
+Sort: %s	Sort: %s	%s
+Speed: %dx	Speed: %dx	Rychlost: %dx
+Stretch to fill	Stretch to fill	Roztáhnout
+Swipe down to browse your games.	Swipe down to browse your games.	Přejetím dolů zobrazíte hry
+Switching output...	Switching output...	Přepínání...
+System	System	Systém
+Tap a game's heart to add it here.	Tap a game's heart to add it here.	Klepnutím na srdce hru přidáte
+This also removes its EEPROM save and states.	This also removes its EEPROM save and states.	Smažou se i uložené pozice
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	Uložený stav bude nahrazen
+This slot is empty	This slot is empty	Prázdná pozice
+Title (A-Z)	Title (A-Z)	Název (A-Z)
+Touch button	Touch button	Dotyková tlačítka
+Touch buttons	Touch buttons	Dotyková tlačítka
+Unassigned	Unassigned	Nepřiřazeno
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	Neuložený postup se ztratí
+Up	Up	Nahoru
+Use the wheel and Centre, or tap an option.	Use the wheel and Centre, or tap an option.	Použijte kolečko a Střed, nebo klepněte
+Waiting for Q2 audio. You can exit if it does not respond.	Waiting for Q2 audio. You can exit if it does not respond.	Přepínání...
+[ ] Also delete save data	[ ] Also delete save data	[ ] Smazat i uložené pozice
+[x] Also delete save data	[x] Also delete save data	[x] Smazat i uložené pozice

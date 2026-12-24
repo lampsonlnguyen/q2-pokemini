@@ -1,0 +1,161 @@
+# 한국어
+  (current)	  (current)	  (*)
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  불투명도 %d%%
+%s: %s	%s: %s	%s: %s
+Assign action	Assign action	동작 지정
+Audio	Audio	소리
+Back	Back	뒤로
+Back to emulator menu	Back to emulator menu	뒤로
+Blue	Blue	파랑
+Browse	Browse	둘러보기
+Cancel	Cancel	취소
+Centre	Centre	가운데
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	버튼 동작 선택
+Choose next overlay	Choose next overlay	다음 버튼
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	게임 중 표시할 버튼 선택
+Close this game before deleting it	Close this game before deleting it	먼저 이 게임을 닫으세요
+Confirm deletion	Confirm deletion	ROM 삭제?
+Continue to confirmation	Continue to confirmation	계속
+Copy .min ROMs to .emuhub/ROMs/pokemini.	Copy .min ROMs to .emuhub/ROMs/pokemini.	게임 복사 위치: .emuhub/ROMs/pokemini
+Could not delete the ROM	Could not delete the ROM	삭제할 수 없음
+Could not enable Q2 music on the card	Could not enable Q2 music on the card	소리를 사용할 수 없음
+Could not load slot %02d	Could not load slot %02d	불러올 수 없음: 슬롯 %02d
+Could not open Q2 Now Playing	Could not open Q2 Now Playing	소리를 사용할 수 없음
+Could not open game audio	Could not open game audio	소리를 사용할 수 없음
+Could not open this ROM	Could not open this ROM	게임을 열 수 없음
+Could not preserve the current game	Could not preserve the current game	저장할 수 없음
+Could not request Q2 audio	Could not request Q2 audio	소리를 사용할 수 없음
+Could not restore game audio on the card	Could not restore game audio on the card	소리를 사용할 수 없음
+Could not save Favorites	Could not save Favorites	저장할 수 없음
+Could not save app settings	Could not save app settings	저장할 수 없음
+Could not save control layout	Could not save control layout	저장할 수 없음
+Could not save slot %02d	Could not save slot %02d	저장할 수 없음: 슬롯 %02d
+Could not set force-close shortcut	Could not set force-close shortcut	저장할 수 없음
+Could not write in-game save	Could not write in-game save	저장할 수 없음
+Crop to fill	Crop to fill	잘라 채우기
+Default	Default	기본값
+Default controls restored	Default controls restored	조작이 초기화됨
+Delete ROM	Delete ROM	ROM 삭제
+Delete ROM and save data	Delete ROM and save data	ROM 삭제 + 상태 저장
+Delete ROM only	Delete ROM only	ROM 삭제
+Delete ROM?	Delete ROM?	ROM 삭제?
+Display and controls	Display and controls	화면 및 조작
+Done	Done	완료
+Down	Down	아래
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	버튼을 끌거나 항목 선택
+Empty slot	Empty slot	빈 슬롯
+Emulator Menu	Emulator Menu	메뉴
+Exit	Exit	종료
+Exit PokeMini, back out of Games, then reopen it	Exit PokeMini, back out of Games, then reopen it	앱을 닫고 다시 여세요
+Exit to Q2-Pod	Exit to Q2-Pod	Q2 Pod으로 나가기
+Fade +	Fade +	불투명도 +
+Fade -	Fade -	불투명도 -
+Fast-forward: Off	Fast-forward: Off	빨리 감기: 끔
+Fast-forward: On	Fast-forward: On	빨리 감기: 켬
+Favorites	Favorites	즐겨찾기
+Filter: LCD dot matrix	Filter: LCD dot matrix	필터: LCD
+Filter: Nearest	Filter: Nearest	필터: Nearest
+Filter: Sharp Bilinear	Filter: Sharp Bilinear	필터: 선명하게
+Force close: Hold Return + Centre	Force close: Hold Return + Centre	강제 종료: 뒤로 + 가운데 길게
+Force close: Off	Force close: Off	강제 종료: 끔
+Game audio	Game audio	게임 소리
+Game audio (on)	Game audio (on)	게임 소리 (켬)
+Game audio is selected	Game audio is selected	게임 소리
+Game volume +	Game volume +	게임 소리 +
+Game volume -	Game volume -	게임 소리 -
+Game volume: %d%%	Game volume: %d%%	게임 소리: %d%%
+Green	Green	초록
+Integer Scale	Integer Scale	정수 배율
+LCD dot matrix	LCD dot matrix	LCD
+LCD palette: %s	LCD palette: %s	팔레트: %s
+Last played	Last played	최근 플레이
+Launch: Resume latest save state	Launch: Resume latest save state	마지막 저장 이어하기
+Launch: Start normally	Launch: Start normally	일반 시작
+Left	Left	왼쪽
+Library options	Library options	라이브러리
+Library settings and games	Library settings and games	설정
+Library: Cover Flow	Library: Cover Flow	라이브러리: Cover Flow
+Library: List view	Library: List view	라이브러리: 목록
+Load	Load	상태 불러오기
+Load slot %02d?	Load slot %02d?	상태 불러오기: %02d?
+Load state	Load state	상태 불러오기
+Loaded slot %02d	Loaded slot %02d	불러옴: 슬롯 %02d
+Loading...	Loading...	불러오는 중...
+Menu	Menu	메뉴
+Monochrome	Monochrome	흑백
+Move, resize, or fade buttons	Move, resize, or fade buttons	버튼 이동 및 크기
+Nearest	Nearest	Nearest
+Next	Next	다음
+Next page	Next page	다음
+Next slot	Next slot	슬롯 +
+No favorites yet	No favorites yet	즐겨찾기 없음
+No recently played games	No recently played games	최근 게임 없음
+Not enough memory to add Favorite	Not enough memory to add Favorite	메모리 부족
+Not enough memory to load Favorites	Not enough memory to load Favorites	메모리 부족
+Not enough memory to load play history	Not enough memory to load play history	메모리 부족
+Not enough memory to record play history	Not enough memory to record play history	메모리 부족
+Not enough memory to refresh ROM library	Not enough memory to refresh ROM library	메모리 부족
+Not enough memory to save play history	Not enough memory to save play history	메모리 부족
+Off	Off	끔
+On	On	켬
+Original aspect	Original aspect	원본 비율
+Overwrite	Overwrite	덮어쓰기
+Overwrite slot %02d?	Overwrite slot %02d?	덮어쓰기: 슬롯 %02d?
+Physical buttons	Physical buttons	버튼
+Picture: %s	Picture: %s	화면: %s
+Play	Play	플레이
+Play/Pause	Play/Pause	재생/일시정지
+Previous	Previous	이전
+Previous game restarted after ROM error	Previous game restarted after ROM error	게임을 열 수 없음
+Previous page	Previous page	이전
+Previous slot	Previous slot	슬롯 -
+Q2 Now Playing	Q2 Now Playing	지금 재생 중
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	소리를 사용할 수 없음
+Q2 audio request timed out	Q2 audio request timed out	소리를 사용할 수 없음
+Q2 music	Q2 music	Q2 음악
+Q2 music (on)	Q2 music (on)	Q2 음악 (켬)
+Q2 music is selected	Q2 music is selected	Q2 음악
+ROM and save data deleted	ROM and save data deleted	ROM 삭제됨
+ROM deleted. Saves kept	ROM deleted. Saves kept	ROM 삭제됨
+ROM deleted. Some related files were kept	ROM deleted. Some related files were kept	ROM 삭제됨
+ROM library	ROM library	라이브러리
+Recent	Recent	최근 재생
+Red	Red	빨강
+Refresh ROMs and covers	Refresh ROMs and covers	라이브러리 새로고침
+Reset controls	Reset controls	조작 초기화
+Resume	Resume	재개
+Return	Return	뒤로
+Right	Right	오른쪽
+Save	Save	저장
+Save data will be kept.	Save data will be kept.	저장 데이터는 유지됩니다
+Save state	Save state	상태 저장하기
+Save state unreadable. Started normally.	Save state unreadable. Started normally.	불러올 수 없음
+Save states	Save states	상태 저장
+Saved	Saved	저장됨
+Saved to slot %02d	Saved to slot %02d	저장됨: 슬롯 %02d
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	휠과 가운데 버튼 또는 터치
+Shake	Shake	흔들기
+Sharp Bilinear	Sharp Bilinear	선명하게
+Size +	Size +	크기 +
+Size -	Size -	크기 -
+Slot %02d of %d	Slot %02d of %d	슬롯 %02d / %d
+Sort: %s	Sort: %s	%s
+Speed: %dx	Speed: %dx	속도: %dx
+Stretch to fill	Stretch to fill	늘려 채우기
+Swipe down to browse your games.	Swipe down to browse your games.	아래로 밀어 게임 보기
+Switching output...	Switching output...	전환 중...
+System	System	시스템
+Tap a game's heart to add it here.	Tap a game's heart to add it here.	하트를 눌러 추가
+This also removes its EEPROM save and states.	This also removes its EEPROM save and states.	저장과 상태도 삭제됩니다
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	저장된 상태가 교체됩니다
+This slot is empty	This slot is empty	빈 슬롯
+Title (A-Z)	Title (A-Z)	제목 (A-Z)
+Touch button	Touch button	터치 버튼
+Touch buttons	Touch buttons	터치 버튼
+Unassigned	Unassigned	미지정
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	저장하지 않은 진행이 사라집니다
+Up	Up	위
+Use the wheel and Centre, or tap an option.	Use the wheel and Centre, or tap an option.	휠과 가운데 버튼 또는 터치
+Waiting for Q2 audio. You can exit if it does not respond.	Waiting for Q2 audio. You can exit if it does not respond.	전환 중...
+[ ] Also delete save data	[ ] Also delete save data	[ ] 저장 데이터도 삭제
+[x] Also delete save data	[x] Also delete save data	[x] 저장 데이터도 삭제

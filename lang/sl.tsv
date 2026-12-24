@@ -1,0 +1,161 @@
+# Slovenščina
+  (current)	  (current)	  (*)
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  prekrivnost %d%%
+%s: %s	%s: %s	%s: %s
+Assign action	Assign action	Dodeli dejanje
+Audio	Audio	Zvok
+Back	Back	Nazaj
+Back to emulator menu	Back to emulator menu	Nazaj
+Blue	Blue	Modra
+Browse	Browse	Brskaj
+Cancel	Cancel	Prekliči
+Centre	Centre	Sredina
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Izberite, kaj gumb naredi
+Choose next overlay	Choose next overlay	Naslednji gumb
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Izberite gumbe, vidne v igri
+Close this game before deleting it	Close this game before deleting it	Najprej zaprite to igro
+Confirm deletion	Confirm deletion	Izbriši ROM?
+Continue to confirmation	Continue to confirmation	Nadaljuj
+Copy .min ROMs to .emuhub/ROMs/pokemini.	Copy .min ROMs to .emuhub/ROMs/pokemini.	Kopirajte igre v: .emuhub/ROMs/pokemini
+Could not delete the ROM	Could not delete the ROM	Ni mogoče izbrisati
+Could not enable Q2 music on the card	Could not enable Q2 music on the card	Zvok ni na voljo
+Could not load slot %02d	Could not load slot %02d	Ni mogoče naložiti: mesto %02d
+Could not open Q2 Now Playing	Could not open Q2 Now Playing	Zvok ni na voljo
+Could not open game audio	Could not open game audio	Zvok ni na voljo
+Could not open this ROM	Could not open this ROM	Igre ni mogoče odpreti
+Could not preserve the current game	Could not preserve the current game	Ni mogoče shraniti
+Could not request Q2 audio	Could not request Q2 audio	Zvok ni na voljo
+Could not restore game audio on the card	Could not restore game audio on the card	Zvok ni na voljo
+Could not save Favorites	Could not save Favorites	Ni mogoče shraniti
+Could not save app settings	Could not save app settings	Ni mogoče shraniti
+Could not save control layout	Could not save control layout	Ni mogoče shraniti
+Could not save slot %02d	Could not save slot %02d	Ni mogoče shraniti: mesto %02d
+Could not set force-close shortcut	Could not set force-close shortcut	Ni mogoče shraniti
+Could not write in-game save	Could not write in-game save	Ni mogoče shraniti
+Crop to fill	Crop to fill	Obreži
+Default	Default	Privzeto
+Default controls restored	Default controls restored	Kontrole ponastavljene
+Delete ROM	Delete ROM	Izbriši ROM
+Delete ROM and save data	Delete ROM and save data	Izbriši ROM + shranjena stanja
+Delete ROM only	Delete ROM only	Izbriši ROM
+Delete ROM?	Delete ROM?	Izbriši ROM?
+Display and controls	Display and controls	Zaslon in kontrole
+Done	Done	Končano
+Down	Down	Dol
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Povlecite gumb ali izberite
+Empty slot	Empty slot	Prazno mesto
+Emulator Menu	Emulator Menu	Meni
+Exit	Exit	Izhod
+Exit PokeMini, back out of Games, then reopen it	Exit PokeMini, back out of Games, then reopen it	Zaprite in znova odprite aplikacijo
+Exit to Q2-Pod	Exit to Q2-Pod	Izhod v Q2 Pod
+Fade +	Fade +	Prekriv. +
+Fade -	Fade -	Prekriv. -
+Fast-forward: Off	Fast-forward: Off	Pospeševanje: Izklj.
+Fast-forward: On	Fast-forward: On	Pospeševanje: Vklj.
+Favorites	Favorites	Priljubljene
+Filter: LCD dot matrix	Filter: LCD dot matrix	Filter: LCD
+Filter: Nearest	Filter: Nearest	Filter: Nearest
+Filter: Sharp Bilinear	Filter: Sharp Bilinear	Filter: Ostro
+Force close: Hold Return + Centre	Force close: Hold Return + Centre	Vsili zapiranje: Drži Nazaj + Sredina
+Force close: Off	Force close: Off	Vsili zapiranje: Izklj.
+Game audio	Game audio	Zvok igre
+Game audio (on)	Game audio (on)	Zvok igre (vklj.)
+Game audio is selected	Game audio is selected	Zvok igre
+Game volume +	Game volume +	Zvok igre +
+Game volume -	Game volume -	Zvok igre -
+Game volume: %d%%	Game volume: %d%%	Zvok igre: %d%%
+Green	Green	Zelena
+Integer Scale	Integer Scale	Celo merilo
+LCD dot matrix	LCD dot matrix	LCD
+LCD palette: %s	LCD palette: %s	Paleta: %s
+Last played	Last played	Nedavno igrano
+Launch: Resume latest save state	Launch: Resume latest save state	Nadaljuj zadnji shranek
+Launch: Start normally	Launch: Start normally	Običajni zagon
+Left	Left	Levi
+Library options	Library options	Knjižnica
+Library settings and games	Library settings and games	Nastavitve
+Library: Cover Flow	Library: Cover Flow	Knjižnica: Cover Flow
+Library: List view	Library: List view	Knjižnica: Seznam
+Load	Load	Naloži stanje
+Load slot %02d?	Load slot %02d?	Naloži stanje: %02d?
+Load state	Load state	Naloži stanje
+Loaded slot %02d	Loaded slot %02d	Naloženo: mesto %02d
+Loading...	Loading...	Nalaganje...
+Menu	Menu	Meni
+Monochrome	Monochrome	Enobarvno
+Move, resize, or fade buttons	Move, resize, or fade buttons	Premakni gumbe
+Nearest	Nearest	Nearest
+Next	Next	Naprej
+Next page	Next page	Naprej
+Next slot	Next slot	Mesto +
+No favorites yet	No favorites yet	Ni še priljubljenih
+No recently played games	No recently played games	Ni nedavnih iger
+Not enough memory to add Favorite	Not enough memory to add Favorite	Premalo pomnilnika
+Not enough memory to load Favorites	Not enough memory to load Favorites	Premalo pomnilnika
+Not enough memory to load play history	Not enough memory to load play history	Premalo pomnilnika
+Not enough memory to record play history	Not enough memory to record play history	Premalo pomnilnika
+Not enough memory to refresh ROM library	Not enough memory to refresh ROM library	Premalo pomnilnika
+Not enough memory to save play history	Not enough memory to save play history	Premalo pomnilnika
+Off	Off	Izklj.
+On	On	Vklj.
+Original aspect	Original aspect	Izvirna velikost
+Overwrite	Overwrite	Prepiši
+Overwrite slot %02d?	Overwrite slot %02d?	Prepiši: mesto %02d?
+Physical buttons	Physical buttons	Gumbi
+Picture: %s	Picture: %s	Slika: %s
+Play	Play	Igraj
+Play/Pause	Play/Pause	Predvajaj/Premor
+Previous	Previous	Prejšnja
+Previous game restarted after ROM error	Previous game restarted after ROM error	Igre ni mogoče odpreti
+Previous page	Previous page	Prejšnja
+Previous slot	Previous slot	Mesto -
+Q2 Now Playing	Q2 Now Playing	Predvaja se
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	Zvok ni na voljo
+Q2 audio request timed out	Q2 audio request timed out	Zvok ni na voljo
+Q2 music	Q2 music	Glasba Q2
+Q2 music (on)	Q2 music (on)	Glasba Q2 (vklj.)
+Q2 music is selected	Q2 music is selected	Glasba Q2
+ROM and save data deleted	ROM and save data deleted	ROM izbrisan
+ROM deleted. Saves kept	ROM deleted. Saves kept	ROM izbrisan
+ROM deleted. Some related files were kept	ROM deleted. Some related files were kept	ROM izbrisan
+ROM library	ROM library	Knjižnica
+Recent	Recent	Nedavno
+Red	Red	Rdeča
+Refresh ROMs and covers	Refresh ROMs and covers	Osveži knjižnico
+Reset controls	Reset controls	Ponastavi kontrole
+Resume	Resume	Nadaljuj
+Return	Return	Nazaj
+Right	Right	Desni
+Save	Save	Shrani
+Save data will be kept.	Save data will be kept.	Shranki bodo ostali
+Save state	Save state	Shrani stanje
+Save state unreadable. Started normally.	Save state unreadable. Started normally.	Ni mogoče naložiti
+Save states	Save states	Shranjena stanja
+Saved	Saved	Shranjeno
+Saved to slot %02d	Saved to slot %02d	Shranjeno: mesto %02d
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Uporabite kolesce in Sredino ali tapnite
+Shake	Shake	Stresi
+Sharp Bilinear	Sharp Bilinear	Ostro
+Size +	Size +	Velikost +
+Size -	Size -	Velikost -
+Slot %02d of %d	Slot %02d of %d	Mesto %02d / %d
+Sort: %s	Sort: %s	%s
+Speed: %dx	Speed: %dx	Hitrost: %dx
+Stretch to fill	Stretch to fill	Raztegni
+Swipe down to browse your games.	Swipe down to browse your games.	Podrsajte navzdol za igre
+Switching output...	Switching output...	Preklapljanje...
+System	System	Sistem
+Tap a game's heart to add it here.	Tap a game's heart to add it here.	Tapnite srce igre
+This also removes its EEPROM save and states.	This also removes its EEPROM save and states.	Izbrisani bodo tudi shranki
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	Shranjeno stanje bo zamenjano
+This slot is empty	This slot is empty	Prazno mesto
+Title (A-Z)	Title (A-Z)	Naslov (A-Z)
+Touch button	Touch button	Gumbi na dotik
+Touch buttons	Touch buttons	Gumbi na dotik
+Unassigned	Unassigned	Nedodeljeno
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	Neshranjen napredek bo izgubljen
+Up	Up	Gor
+Use the wheel and Centre, or tap an option.	Use the wheel and Centre, or tap an option.	Uporabite kolesce in Sredino ali tapnite
+Waiting for Q2 audio. You can exit if it does not respond.	Waiting for Q2 audio. You can exit if it does not respond.	Preklapljanje...
+[ ] Also delete save data	[ ] Also delete save data	[ ] Izbriši tudi shranke
+[x] Also delete save data	[x] Also delete save data	[x] Izbriši tudi shranke

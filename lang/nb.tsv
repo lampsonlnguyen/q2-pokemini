@@ -1,0 +1,161 @@
+# Norsk bokmål
+  (current)	  (current)	  (*)
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  dekkevne %d%%
+%s: %s	%s: %s	%s: %s
+Assign action	Assign action	Tildel handling
+Audio	Audio	Lyd
+Back	Back	Tilbake
+Back to emulator menu	Back to emulator menu	Tilbake
+Blue	Blue	Blå
+Browse	Browse	Bla
+Cancel	Cancel	Avbryt
+Centre	Centre	Midten
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Velg hva knappen gjør
+Choose next overlay	Choose next overlay	Neste knapp
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Velg knappene som vises i spill
+Close this game before deleting it	Close this game before deleting it	Lukk dette spillet først
+Confirm deletion	Confirm deletion	Slett ROM?
+Continue to confirmation	Continue to confirmation	Fortsett
+Copy .min ROMs to .emuhub/ROMs/pokemini.	Copy .min ROMs to .emuhub/ROMs/pokemini.	Kopier spill til: .emuhub/ROMs/pokemini
+Could not delete the ROM	Could not delete the ROM	Kunne ikke slette
+Could not enable Q2 music on the card	Could not enable Q2 music on the card	Lyd er ikke tilgjengelig
+Could not load slot %02d	Could not load slot %02d	Kunne ikke laste inn: plass %02d
+Could not open Q2 Now Playing	Could not open Q2 Now Playing	Lyd er ikke tilgjengelig
+Could not open game audio	Could not open game audio	Lyd er ikke tilgjengelig
+Could not open this ROM	Could not open this ROM	Kunne ikke åpne spillet
+Could not preserve the current game	Could not preserve the current game	Kunne ikke lagre
+Could not request Q2 audio	Could not request Q2 audio	Lyd er ikke tilgjengelig
+Could not restore game audio on the card	Could not restore game audio on the card	Lyd er ikke tilgjengelig
+Could not save Favorites	Could not save Favorites	Kunne ikke lagre
+Could not save app settings	Could not save app settings	Kunne ikke lagre
+Could not save control layout	Could not save control layout	Kunne ikke lagre
+Could not save slot %02d	Could not save slot %02d	Kunne ikke lagre: plass %02d
+Could not set force-close shortcut	Could not set force-close shortcut	Kunne ikke lagre
+Could not write in-game save	Could not write in-game save	Kunne ikke lagre
+Crop to fill	Crop to fill	Beskjær
+Default	Default	Standard
+Default controls restored	Default controls restored	Kontroller tilbakestilt
+Delete ROM	Delete ROM	Slett ROM
+Delete ROM and save data	Delete ROM and save data	Slett ROM + lagrede tilstander
+Delete ROM only	Delete ROM only	Slett ROM
+Delete ROM?	Delete ROM?	Slett ROM?
+Display and controls	Display and controls	Skjerm og kontroller
+Done	Done	Ferdig
+Down	Down	Ned
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Dra en knapp eller velg
+Empty slot	Empty slot	Tom plass
+Emulator Menu	Emulator Menu	Meny
+Exit	Exit	Avslutt
+Exit PokeMini, back out of Games, then reopen it	Exit PokeMini, back out of Games, then reopen it	Lukk og åpne appen på nytt
+Exit to Q2-Pod	Exit to Q2-Pod	Avslutt til Q2 Pod
+Fade +	Fade +	Dekk +
+Fade -	Fade -	Dekk -
+Fast-forward: Off	Fast-forward: Off	Spol fremover: Av
+Fast-forward: On	Fast-forward: On	Spol fremover: På
+Favorites	Favorites	Favoritter
+Filter: LCD dot matrix	Filter: LCD dot matrix	Filter: LCD
+Filter: Nearest	Filter: Nearest	Filter: Nearest
+Filter: Sharp Bilinear	Filter: Sharp Bilinear	Filter: Skarp
+Force close: Hold Return + Centre	Force close: Hold Return + Centre	Tving avslutning: Hold Tilbake + Midten
+Force close: Off	Force close: Off	Tving avslutning: Av
+Game audio	Game audio	Spillyd
+Game audio (on)	Game audio (on)	Spillyd (på)
+Game audio is selected	Game audio is selected	Spillyd
+Game volume +	Game volume +	Spillyd +
+Game volume -	Game volume -	Spillyd -
+Game volume: %d%%	Game volume: %d%%	Spillyd: %d%%
+Green	Green	Grønn
+Integer Scale	Integer Scale	Heltallsskala
+LCD dot matrix	LCD dot matrix	LCD
+LCD palette: %s	LCD palette: %s	Palett: %s
+Last played	Last played	Nylig spilt
+Launch: Resume latest save state	Launch: Resume latest save state	Fortsett siste lagring
+Launch: Start normally	Launch: Start normally	Start normalt
+Left	Left	Venstre
+Library options	Library options	Bibliotek
+Library settings and games	Library settings and games	Innstillinger
+Library: Cover Flow	Library: Cover Flow	Bibliotek: Cover Flow
+Library: List view	Library: List view	Bibliotek: Liste
+Load	Load	Last inn tilstand
+Load slot %02d?	Load slot %02d?	Last inn tilstand: %02d?
+Load state	Load state	Last inn tilstand
+Loaded slot %02d	Loaded slot %02d	Lastet inn: plass %02d
+Loading...	Loading...	Laster...
+Menu	Menu	Meny
+Monochrome	Monochrome	Monokrom
+Move, resize, or fade buttons	Move, resize, or fade buttons	Flytt knapper
+Nearest	Nearest	Nearest
+Next	Next	Neste
+Next page	Next page	Neste
+Next slot	Next slot	Plass +
+No favorites yet	No favorites yet	Ingen favoritter ennå
+No recently played games	No recently played games	Ingen nylige spill
+Not enough memory to add Favorite	Not enough memory to add Favorite	Ikke nok minne
+Not enough memory to load Favorites	Not enough memory to load Favorites	Ikke nok minne
+Not enough memory to load play history	Not enough memory to load play history	Ikke nok minne
+Not enough memory to record play history	Not enough memory to record play history	Ikke nok minne
+Not enough memory to refresh ROM library	Not enough memory to refresh ROM library	Ikke nok minne
+Not enough memory to save play history	Not enough memory to save play history	Ikke nok minne
+Off	Off	Av
+On	On	På
+Original aspect	Original aspect	Original størrelse
+Overwrite	Overwrite	Overskriv
+Overwrite slot %02d?	Overwrite slot %02d?	Overskriv: plass %02d?
+Physical buttons	Physical buttons	Knapper
+Picture: %s	Picture: %s	Bilde: %s
+Play	Play	Spill
+Play/Pause	Play/Pause	Spill/pause
+Previous	Previous	Forrige
+Previous game restarted after ROM error	Previous game restarted after ROM error	Kunne ikke åpne spillet
+Previous page	Previous page	Forrige
+Previous slot	Previous slot	Plass -
+Q2 Now Playing	Q2 Now Playing	Spilles nå
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	Lyd er ikke tilgjengelig
+Q2 audio request timed out	Q2 audio request timed out	Lyd er ikke tilgjengelig
+Q2 music	Q2 music	Q2-musikk
+Q2 music (on)	Q2 music (on)	Q2-musikk (på)
+Q2 music is selected	Q2 music is selected	Q2-musikk
+ROM and save data deleted	ROM and save data deleted	ROM slettet
+ROM deleted. Saves kept	ROM deleted. Saves kept	ROM slettet
+ROM deleted. Some related files were kept	ROM deleted. Some related files were kept	ROM slettet
+ROM library	ROM library	Bibliotek
+Recent	Recent	Nylig spilt
+Red	Red	Rød
+Refresh ROMs and covers	Refresh ROMs and covers	Oppdater bibliotek
+Reset controls	Reset controls	Tilbakestill kontroller
+Resume	Resume	Gjenoppta
+Return	Return	Tilbake
+Right	Right	Høyre
+Save	Save	Lagre
+Save data will be kept.	Save data will be kept.	Lagringer beholdes
+Save state	Save state	Lagre tilstand
+Save state unreadable. Started normally.	Save state unreadable. Started normally.	Kunne ikke laste inn
+Save states	Save states	Lagrede tilstander
+Saved	Saved	Lagret
+Saved to slot %02d	Saved to slot %02d	Lagret: plass %02d
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Bruk hjulet og Midten, eller trykk
+Shake	Shake	Rist
+Sharp Bilinear	Sharp Bilinear	Skarp
+Size +	Size +	Str. +
+Size -	Size -	Str. -
+Slot %02d of %d	Slot %02d of %d	Plass %02d / %d
+Sort: %s	Sort: %s	%s
+Speed: %dx	Speed: %dx	Hastighet: %dx
+Stretch to fill	Stretch to fill	Strekk
+Swipe down to browse your games.	Swipe down to browse your games.	Sveip ned for å se spillene
+Switching output...	Switching output...	Bytter...
+System	System	System
+Tap a game's heart to add it here.	Tap a game's heart to add it here.	Trykk på et spills hjerte
+This also removes its EEPROM save and states.	This also removes its EEPROM save and states.	Lagringer slettes også
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	Den lagrede tilstanden erstattes
+This slot is empty	This slot is empty	Tom plass
+Title (A-Z)	Title (A-Z)	Tittel (A-Z)
+Touch button	Touch button	Berøringsknapper
+Touch buttons	Touch buttons	Berøringsknapper
+Unassigned	Unassigned	Ikke tildelt
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	Ulagret fremgang går tapt
+Up	Up	Opp
+Use the wheel and Centre, or tap an option.	Use the wheel and Centre, or tap an option.	Bruk hjulet og Midten, eller trykk
+Waiting for Q2 audio. You can exit if it does not respond.	Waiting for Q2 audio. You can exit if it does not respond.	Bytter...
+[ ] Also delete save data	[ ] Also delete save data	[ ] Slett også lagringer
+[x] Also delete save data	[x] Also delete save data	[x] Slett også lagringer

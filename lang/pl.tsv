@@ -1,0 +1,161 @@
+# Polski
+  (current)	  (current)	  (*)
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  krycie %d%%
+%s: %s	%s: %s	%s: %s
+Assign action	Assign action	Przypisz akcję
+Audio	Audio	Dźwięk
+Back	Back	Wstecz
+Back to emulator menu	Back to emulator menu	Wstecz
+Blue	Blue	Niebieska
+Browse	Browse	Przeglądaj
+Cancel	Cancel	Anuluj
+Centre	Centre	Środek
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Wybierz działanie przycisku
+Choose next overlay	Choose next overlay	Następny przycisk
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Wybierz przyciski widoczne w grze
+Close this game before deleting it	Close this game before deleting it	Najpierw zamknij tę grę
+Confirm deletion	Confirm deletion	Usuń ROM?
+Continue to confirmation	Continue to confirmation	Kontynuuj
+Copy .min ROMs to .emuhub/ROMs/pokemini.	Copy .min ROMs to .emuhub/ROMs/pokemini.	Skopiuj gry do: .emuhub/ROMs/pokemini
+Could not delete the ROM	Could not delete the ROM	Nie udało się usunąć
+Could not enable Q2 music on the card	Could not enable Q2 music on the card	Dźwięk niedostępny
+Could not load slot %02d	Could not load slot %02d	Nie udało się wczytać: miejsce %02d
+Could not open Q2 Now Playing	Could not open Q2 Now Playing	Dźwięk niedostępny
+Could not open game audio	Could not open game audio	Dźwięk niedostępny
+Could not open this ROM	Could not open this ROM	Nie można otworzyć gry
+Could not preserve the current game	Could not preserve the current game	Nie udało się zapisać
+Could not request Q2 audio	Could not request Q2 audio	Dźwięk niedostępny
+Could not restore game audio on the card	Could not restore game audio on the card	Dźwięk niedostępny
+Could not save Favorites	Could not save Favorites	Nie udało się zapisać
+Could not save app settings	Could not save app settings	Nie udało się zapisać
+Could not save control layout	Could not save control layout	Nie udało się zapisać
+Could not save slot %02d	Could not save slot %02d	Nie udało się zapisać: miejsce %02d
+Could not set force-close shortcut	Could not set force-close shortcut	Nie udało się zapisać
+Could not write in-game save	Could not write in-game save	Nie udało się zapisać
+Crop to fill	Crop to fill	Przytnij
+Default	Default	Domyślna
+Default controls restored	Default controls restored	Sterowanie zresetowane
+Delete ROM	Delete ROM	Usuń ROM
+Delete ROM and save data	Delete ROM and save data	Usuń ROM + zapisane stany
+Delete ROM only	Delete ROM only	Usuń ROM
+Delete ROM?	Delete ROM?	Usuń ROM?
+Display and controls	Display and controls	Ekran i sterowanie
+Done	Done	Gotowe
+Down	Down	W dół
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Przeciągnij przycisk lub wybierz
+Empty slot	Empty slot	Puste miejsce
+Emulator Menu	Emulator Menu	Menu
+Exit	Exit	Wyjdź
+Exit PokeMini, back out of Games, then reopen it	Exit PokeMini, back out of Games, then reopen it	Zamknij i otwórz aplikację
+Exit to Q2-Pod	Exit to Q2-Pod	Wyjdź do Q2 Pod
+Fade +	Fade +	Krycie +
+Fade -	Fade -	Krycie -
+Fast-forward: Off	Fast-forward: Off	Przyspieszanie: Wył.
+Fast-forward: On	Fast-forward: On	Przyspieszanie: Wł.
+Favorites	Favorites	Ulubione
+Filter: LCD dot matrix	Filter: LCD dot matrix	Filtr: LCD
+Filter: Nearest	Filter: Nearest	Filtr: Nearest
+Filter: Sharp Bilinear	Filter: Sharp Bilinear	Filtr: Ostry
+Force close: Hold Return + Centre	Force close: Hold Return + Centre	Wymuś zamknięcie: Przytrzymaj Wstecz + Środek
+Force close: Off	Force close: Off	Wymuś zamknięcie: Wył.
+Game audio	Game audio	Dźwięk gry
+Game audio (on)	Game audio (on)	Dźwięk gry (wł.)
+Game audio is selected	Game audio is selected	Dźwięk gry
+Game volume +	Game volume +	Dźwięk gry +
+Game volume -	Game volume -	Dźwięk gry -
+Game volume: %d%%	Game volume: %d%%	Dźwięk gry: %d%%
+Green	Green	Zielona
+Integer Scale	Integer Scale	Skala całkowita
+LCD dot matrix	LCD dot matrix	LCD
+LCD palette: %s	LCD palette: %s	Paleta: %s
+Last played	Last played	Ostatnio grane
+Launch: Resume latest save state	Launch: Resume latest save state	Wznów ostatni zapis
+Launch: Start normally	Launch: Start normally	Start normalny
+Left	Left	Lewy
+Library options	Library options	Biblioteka
+Library settings and games	Library settings and games	Ustawienia
+Library: Cover Flow	Library: Cover Flow	Biblioteka: Cover Flow
+Library: List view	Library: List view	Biblioteka: Lista
+Load	Load	Wczytaj stan
+Load slot %02d?	Load slot %02d?	Wczytaj stan: %02d?
+Load state	Load state	Wczytaj stan
+Loaded slot %02d	Loaded slot %02d	Wczytano: miejsce %02d
+Loading...	Loading...	Wczytywanie...
+Menu	Menu	Menu
+Monochrome	Monochrome	Monochromatyczna
+Move, resize, or fade buttons	Move, resize, or fade buttons	Przesuń przyciski
+Nearest	Nearest	Nearest
+Next	Next	Dalej
+Next page	Next page	Dalej
+Next slot	Next slot	Miejsce +
+No favorites yet	No favorites yet	Brak ulubionych
+No recently played games	No recently played games	Brak ostatnich gier
+Not enough memory to add Favorite	Not enough memory to add Favorite	Za mało pamięci
+Not enough memory to load Favorites	Not enough memory to load Favorites	Za mało pamięci
+Not enough memory to load play history	Not enough memory to load play history	Za mało pamięci
+Not enough memory to record play history	Not enough memory to record play history	Za mało pamięci
+Not enough memory to refresh ROM library	Not enough memory to refresh ROM library	Za mało pamięci
+Not enough memory to save play history	Not enough memory to save play history	Za mało pamięci
+Off	Off	Wył.
+On	On	Wł.
+Original aspect	Original aspect	Oryginalny rozmiar
+Overwrite	Overwrite	Nadpisz
+Overwrite slot %02d?	Overwrite slot %02d?	Nadpisz: miejsce %02d?
+Physical buttons	Physical buttons	Przyciski
+Picture: %s	Picture: %s	Obraz: %s
+Play	Play	Graj
+Play/Pause	Play/Pause	Odtwarzanie/Pauza
+Previous	Previous	Poprzednia
+Previous game restarted after ROM error	Previous game restarted after ROM error	Nie można otworzyć gry
+Previous page	Previous page	Poprzednia
+Previous slot	Previous slot	Miejsce -
+Q2 Now Playing	Q2 Now Playing	Odtwarzane
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	Dźwięk niedostępny
+Q2 audio request timed out	Q2 audio request timed out	Dźwięk niedostępny
+Q2 music	Q2 music	Muzyka Q2
+Q2 music (on)	Q2 music (on)	Muzyka Q2 (wł.)
+Q2 music is selected	Q2 music is selected	Muzyka Q2
+ROM and save data deleted	ROM and save data deleted	ROM usunięty
+ROM deleted. Saves kept	ROM deleted. Saves kept	ROM usunięty
+ROM deleted. Some related files were kept	ROM deleted. Some related files were kept	ROM usunięty
+ROM library	ROM library	Biblioteka
+Recent	Recent	Ostatnie
+Red	Red	Czerwona
+Refresh ROMs and covers	Refresh ROMs and covers	Odśwież bibliotekę
+Reset controls	Reset controls	Resetuj sterowanie
+Resume	Resume	Wznów
+Return	Return	Wstecz
+Right	Right	Prawy
+Save	Save	Zapisz
+Save data will be kept.	Save data will be kept.	Zapisy zostaną zachowane
+Save state	Save state	Zapisz stan
+Save state unreadable. Started normally.	Save state unreadable. Started normally.	Nie udało się wczytać
+Save states	Save states	Zapisane stany
+Saved	Saved	Zapisano
+Saved to slot %02d	Saved to slot %02d	Zapisano: miejsce %02d
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Użyj kółka i Środka lub dotknij
+Shake	Shake	Potrząśnij
+Sharp Bilinear	Sharp Bilinear	Ostry
+Size +	Size +	Rozmiar +
+Size -	Size -	Rozmiar -
+Slot %02d of %d	Slot %02d of %d	Miejsce %02d / %d
+Sort: %s	Sort: %s	%s
+Speed: %dx	Speed: %dx	Prędkość: %dx
+Stretch to fill	Stretch to fill	Rozciągnij
+Swipe down to browse your games.	Swipe down to browse your games.	Przesuń w dół, by zobaczyć gry
+Switching output...	Switching output...	Przełączanie...
+System	System	System
+Tap a game's heart to add it here.	Tap a game's heart to add it here.	Dotknij serca gry, by ją dodać
+This also removes its EEPROM save and states.	This also removes its EEPROM save and states.	Zapisy też zostaną usunięte
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	Zapisany stan zostanie zastąpiony
+This slot is empty	This slot is empty	Puste miejsce
+Title (A-Z)	Title (A-Z)	Tytuł (A-Z)
+Touch button	Touch button	Przyciski dotykowe
+Touch buttons	Touch buttons	Przyciski dotykowe
+Unassigned	Unassigned	Nieprzypisany
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	Niezapisany postęp przepadnie
+Up	Up	W górę
+Use the wheel and Centre, or tap an option.	Use the wheel and Centre, or tap an option.	Użyj kółka i Środka lub dotknij
+Waiting for Q2 audio. You can exit if it does not respond.	Waiting for Q2 audio. You can exit if it does not respond.	Przełączanie...
+[ ] Also delete save data	[ ] Also delete save data	[ ] Usuń też zapisy
+[x] Also delete save data	[x] Also delete save data	[x] Usuń też zapisy

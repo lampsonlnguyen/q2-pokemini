@@ -1,0 +1,161 @@
+# Türkçe
+  (current)	  (current)	  (*)
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  opaklık %d%%
+%s: %s	%s: %s	%s: %s
+Assign action	Assign action	Eylem ata
+Audio	Audio	Ses
+Back	Back	Geri
+Back to emulator menu	Back to emulator menu	Geri
+Blue	Blue	Mavi
+Browse	Browse	Gözat
+Cancel	Cancel	İptal
+Centre	Centre	Orta
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Tuşun işlevini seçin
+Choose next overlay	Choose next overlay	Sonraki tuş
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Oyunda görünecek tuşları seçin
+Close this game before deleting it	Close this game before deleting it	Önce bu oyunu kapatın
+Confirm deletion	Confirm deletion	ROM'u sil?
+Continue to confirmation	Continue to confirmation	Devam
+Copy .min ROMs to .emuhub/ROMs/pokemini.	Copy .min ROMs to .emuhub/ROMs/pokemini.	Oyunları buraya kopyalayın: .emuhub/ROMs/pokemini
+Could not delete the ROM	Could not delete the ROM	Silinemedi
+Could not enable Q2 music on the card	Could not enable Q2 music on the card	Ses kullanılamıyor
+Could not load slot %02d	Could not load slot %02d	Yüklenemedi: yuva %02d
+Could not open Q2 Now Playing	Could not open Q2 Now Playing	Ses kullanılamıyor
+Could not open game audio	Could not open game audio	Ses kullanılamıyor
+Could not open this ROM	Could not open this ROM	Oyun açılamadı
+Could not preserve the current game	Could not preserve the current game	Kaydedilemedi
+Could not request Q2 audio	Could not request Q2 audio	Ses kullanılamıyor
+Could not restore game audio on the card	Could not restore game audio on the card	Ses kullanılamıyor
+Could not save Favorites	Could not save Favorites	Kaydedilemedi
+Could not save app settings	Could not save app settings	Kaydedilemedi
+Could not save control layout	Could not save control layout	Kaydedilemedi
+Could not save slot %02d	Could not save slot %02d	Kaydedilemedi: yuva %02d
+Could not set force-close shortcut	Could not set force-close shortcut	Kaydedilemedi
+Could not write in-game save	Could not write in-game save	Kaydedilemedi
+Crop to fill	Crop to fill	Kırparak doldur
+Default	Default	Varsayılan
+Default controls restored	Default controls restored	Kontroller sıfırlandı
+Delete ROM	Delete ROM	ROM'u sil
+Delete ROM and save data	Delete ROM and save data	ROM'u sil + durum kayıtları
+Delete ROM only	Delete ROM only	ROM'u sil
+Delete ROM?	Delete ROM?	ROM'u sil?
+Display and controls	Display and controls	Ekran ve kontroller
+Done	Done	Bitti
+Down	Down	Aşağı
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Tuşu sürükleyin ya da seçin
+Empty slot	Empty slot	Boş yuva
+Emulator Menu	Emulator Menu	Menü
+Exit	Exit	Çık
+Exit PokeMini, back out of Games, then reopen it	Exit PokeMini, back out of Games, then reopen it	Uygulamayı kapatıp açın
+Exit to Q2-Pod	Exit to Q2-Pod	Q2 Pod'a çık
+Fade +	Fade +	Opaklık +
+Fade -	Fade -	Opaklık -
+Fast-forward: Off	Fast-forward: Off	Hızlı ileri: Kapalı
+Fast-forward: On	Fast-forward: On	Hızlı ileri: Açık
+Favorites	Favorites	Favoriler
+Filter: LCD dot matrix	Filter: LCD dot matrix	Filtre: LCD
+Filter: Nearest	Filter: Nearest	Filtre: Nearest
+Filter: Sharp Bilinear	Filter: Sharp Bilinear	Filtre: Keskin
+Force close: Hold Return + Centre	Force close: Hold Return + Centre	Zorla kapat: Geri + Orta basılı tut
+Force close: Off	Force close: Off	Zorla kapat: Kapalı
+Game audio	Game audio	Oyun sesi
+Game audio (on)	Game audio (on)	Oyun sesi (açık)
+Game audio is selected	Game audio is selected	Oyun sesi
+Game volume +	Game volume +	Oyun sesi +
+Game volume -	Game volume -	Oyun sesi -
+Game volume: %d%%	Game volume: %d%%	Oyun sesi: %d%%
+Green	Green	Yeşil
+Integer Scale	Integer Scale	Tam sayı ölçek
+LCD dot matrix	LCD dot matrix	LCD
+LCD palette: %s	LCD palette: %s	Palet: %s
+Last played	Last played	Son oynananlar
+Launch: Resume latest save state	Launch: Resume latest save state	Son kayıttan sürdür
+Launch: Start normally	Launch: Start normally	Normal başlat
+Left	Left	Sol
+Library options	Library options	Kitaplık
+Library settings and games	Library settings and games	Ayarlar
+Library: Cover Flow	Library: Cover Flow	Kitaplık: Cover Flow
+Library: List view	Library: List view	Kitaplık: Liste
+Load	Load	Durumu yükle
+Load slot %02d?	Load slot %02d?	Durumu yükle: %02d?
+Load state	Load state	Durumu yükle
+Loaded slot %02d	Loaded slot %02d	Yüklendi: yuva %02d
+Loading...	Loading...	Yükleniyor...
+Menu	Menu	Menü
+Monochrome	Monochrome	Tek renk
+Move, resize, or fade buttons	Move, resize, or fade buttons	Tuşları taşı
+Nearest	Nearest	Nearest
+Next	Next	Sonraki
+Next page	Next page	Sonraki
+Next slot	Next slot	Yuva +
+No favorites yet	No favorites yet	Henüz favori yok
+No recently played games	No recently played games	Son oynanan yok
+Not enough memory to add Favorite	Not enough memory to add Favorite	Yetersiz bellek
+Not enough memory to load Favorites	Not enough memory to load Favorites	Yetersiz bellek
+Not enough memory to load play history	Not enough memory to load play history	Yetersiz bellek
+Not enough memory to record play history	Not enough memory to record play history	Yetersiz bellek
+Not enough memory to refresh ROM library	Not enough memory to refresh ROM library	Yetersiz bellek
+Not enough memory to save play history	Not enough memory to save play history	Yetersiz bellek
+Off	Off	Kapalı
+On	On	Açık
+Original aspect	Original aspect	Orijinal boyut
+Overwrite	Overwrite	Üzerine yaz
+Overwrite slot %02d?	Overwrite slot %02d?	Üzerine yaz: yuva %02d?
+Physical buttons	Physical buttons	Tuşlar
+Picture: %s	Picture: %s	Görüntü: %s
+Play	Play	Oyna
+Play/Pause	Play/Pause	Çal/Duraklat
+Previous	Previous	Önceki
+Previous game restarted after ROM error	Previous game restarted after ROM error	Oyun açılamadı
+Previous page	Previous page	Önceki
+Previous slot	Previous slot	Yuva -
+Q2 Now Playing	Q2 Now Playing	Şimdi çalıyor
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	Ses kullanılamıyor
+Q2 audio request timed out	Q2 audio request timed out	Ses kullanılamıyor
+Q2 music	Q2 music	Q2 müziği
+Q2 music (on)	Q2 music (on)	Q2 müziği (açık)
+Q2 music is selected	Q2 music is selected	Q2 müziği
+ROM and save data deleted	ROM and save data deleted	ROM silindi
+ROM deleted. Saves kept	ROM deleted. Saves kept	ROM silindi
+ROM deleted. Some related files were kept	ROM deleted. Some related files were kept	ROM silindi
+ROM library	ROM library	Kitaplık
+Recent	Recent	Son çalınanlar
+Red	Red	Kırmızı
+Refresh ROMs and covers	Refresh ROMs and covers	Kitaplığı yenile
+Reset controls	Reset controls	Kontrolleri sıfırla
+Resume	Resume	Devam et
+Return	Return	Geri
+Right	Right	Sağ
+Save	Save	Kaydet
+Save data will be kept.	Save data will be kept.	Kayıtlar korunacak
+Save state	Save state	Durumu kaydet
+Save state unreadable. Started normally.	Save state unreadable. Started normally.	Yüklenemedi
+Save states	Save states	Durum kayıtları
+Saved	Saved	Kaydedildi
+Saved to slot %02d	Saved to slot %02d	Kaydedildi: yuva %02d
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Tekerleği ve Orta'yı kullanın ya da dokunun
+Shake	Shake	Salla
+Sharp Bilinear	Sharp Bilinear	Keskin
+Size +	Size +	Boyut +
+Size -	Size -	Boyut -
+Slot %02d of %d	Slot %02d of %d	Yuva %02d / %d
+Sort: %s	Sort: %s	%s
+Speed: %dx	Speed: %dx	Hız: %dx
+Stretch to fill	Stretch to fill	Uzatarak doldur
+Swipe down to browse your games.	Swipe down to browse your games.	Oyunlar için aşağı kaydırın
+Switching output...	Switching output...	Değiştiriliyor...
+System	System	Sistem
+Tap a game's heart to add it here.	Tap a game's heart to add it here.	Eklemek için kalbe dokunun
+This also removes its EEPROM save and states.	This also removes its EEPROM save and states.	Kayıtlar da silinecek
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	Kayıtlı durum değiştirilecek
+This slot is empty	This slot is empty	Boş yuva
+Title (A-Z)	Title (A-Z)	Ad (A-Z)
+Touch button	Touch button	Dokunmatik tuşlar
+Touch buttons	Touch buttons	Dokunmatik tuşlar
+Unassigned	Unassigned	Atanmamış
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	Kaydedilmemiş ilerleme kaybolacak
+Up	Up	Yukarı
+Use the wheel and Centre, or tap an option.	Use the wheel and Centre, or tap an option.	Tekerleği ve Orta'yı kullanın ya da dokunun
+Waiting for Q2 audio. You can exit if it does not respond.	Waiting for Q2 audio. You can exit if it does not respond.	Değiştiriliyor...
+[ ] Also delete save data	[ ] Also delete save data	[ ] Kayıtları da sil
+[x] Also delete save data	[x] Also delete save data	[x] Kayıtları da sil

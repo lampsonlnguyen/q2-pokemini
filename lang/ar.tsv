@@ -1,0 +1,161 @@
+# العربية
+  (current)	  (current)	  (*)
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  العتامة %d%%
+%s: %s	%s: %s	%s: %s
+Assign action	Assign action	تعيين إجراء
+Audio	Audio	الصوت
+Back	Back	رجوع
+Back to emulator menu	Back to emulator menu	رجوع
+Blue	Blue	أزرق
+Browse	Browse	تصفح
+Cancel	Cancel	إلغاء
+Centre	Centre	المركز
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	اختر وظيفة الزر
+Choose next overlay	Choose next overlay	الزر التالي
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	اختر الأزرار الظاهرة في اللعب
+Close this game before deleting it	Close this game before deleting it	أغلق هذه اللعبة أولا
+Confirm deletion	Confirm deletion	حذف ROM?
+Continue to confirmation	Continue to confirmation	متابعة
+Copy .min ROMs to .emuhub/ROMs/pokemini.	Copy .min ROMs to .emuhub/ROMs/pokemini.	انسخ الألعاب إلى: .emuhub/ROMs/pokemini
+Could not delete the ROM	Could not delete the ROM	تعذر الحذف
+Could not enable Q2 music on the card	Could not enable Q2 music on the card	الصوت غير متاح
+Could not load slot %02d	Could not load slot %02d	تعذر التحميل: خانة %02d
+Could not open Q2 Now Playing	Could not open Q2 Now Playing	الصوت غير متاح
+Could not open game audio	Could not open game audio	الصوت غير متاح
+Could not open this ROM	Could not open this ROM	تعذر فتح هذه اللعبة
+Could not preserve the current game	Could not preserve the current game	تعذر الحفظ
+Could not request Q2 audio	Could not request Q2 audio	الصوت غير متاح
+Could not restore game audio on the card	Could not restore game audio on the card	الصوت غير متاح
+Could not save Favorites	Could not save Favorites	تعذر الحفظ
+Could not save app settings	Could not save app settings	تعذر الحفظ
+Could not save control layout	Could not save control layout	تعذر الحفظ
+Could not save slot %02d	Could not save slot %02d	تعذر الحفظ: خانة %02d
+Could not set force-close shortcut	Could not set force-close shortcut	تعذر الحفظ
+Could not write in-game save	Could not write in-game save	تعذر الحفظ
+Crop to fill	Crop to fill	قص للملء
+Default	Default	افتراضي
+Default controls restored	Default controls restored	أعيد ضبط التحكم
+Delete ROM	Delete ROM	حذف ROM
+Delete ROM and save data	Delete ROM and save data	حذف ROM + حالات الحفظ
+Delete ROM only	Delete ROM only	حذف ROM
+Delete ROM?	Delete ROM?	حذف ROM?
+Display and controls	Display and controls	العرض والتحكم
+Done	Done	تم
+Down	Down	أسفل
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	اسحب زرا أو اختر خيارا
+Empty slot	Empty slot	خانة فارغة
+Emulator Menu	Emulator Menu	القائمة
+Exit	Exit	خروج
+Exit PokeMini, back out of Games, then reopen it	Exit PokeMini, back out of Games, then reopen it	أغلق التطبيق وافتحه ثانية
+Exit to Q2-Pod	Exit to Q2-Pod	خروج إلى Q2 Pod
+Fade +	Fade +	العتامة +
+Fade -	Fade -	العتامة -
+Fast-forward: Off	Fast-forward: Off	تسريع: إيقاف
+Fast-forward: On	Fast-forward: On	تسريع: تشغيل
+Favorites	Favorites	المفضلة
+Filter: LCD dot matrix	Filter: LCD dot matrix	مرشح: LCD
+Filter: Nearest	Filter: Nearest	مرشح: Nearest
+Filter: Sharp Bilinear	Filter: Sharp Bilinear	مرشح: حاد
+Force close: Hold Return + Centre	Force close: Hold Return + Centre	إغلاق إجباري: اضغط رجوع + المركز
+Force close: Off	Force close: Off	إغلاق إجباري: إيقاف
+Game audio	Game audio	صوت اللعبة
+Game audio (on)	Game audio (on)	صوت اللعبة (تشغيل)
+Game audio is selected	Game audio is selected	صوت اللعبة
+Game volume +	Game volume +	صوت اللعبة +
+Game volume -	Game volume -	صوت اللعبة -
+Game volume: %d%%	Game volume: %d%%	صوت اللعبة: %d%%
+Green	Green	أخضر
+Integer Scale	Integer Scale	تكبير صحيح
+LCD dot matrix	LCD dot matrix	LCD
+LCD palette: %s	LCD palette: %s	لوحة الألوان: %s
+Last played	Last played	لعبت مؤخرا
+Launch: Resume latest save state	Launch: Resume latest save state	متابعة آخر حفظ
+Launch: Start normally	Launch: Start normally	بدء عادي
+Left	Left	اليسار
+Library options	Library options	المكتبة
+Library settings and games	Library settings and games	الإعدادات
+Library: Cover Flow	Library: Cover Flow	المكتبة: Cover Flow
+Library: List view	Library: List view	المكتبة: قائمة
+Load	Load	تحميل الحالة
+Load slot %02d?	Load slot %02d?	تحميل الحالة: %02d?
+Load state	Load state	تحميل الحالة
+Loaded slot %02d	Loaded slot %02d	تم التحميل: خانة %02d
+Loading...	Loading...	جار التحميل...
+Menu	Menu	القائمة
+Monochrome	Monochrome	أحادي اللون
+Move, resize, or fade buttons	Move, resize, or fade buttons	نقل الأزرار أو تحجيمها
+Nearest	Nearest	Nearest
+Next	Next	التالي
+Next page	Next page	التالي
+Next slot	Next slot	خانة +
+No favorites yet	No favorites yet	لا مفضلة بعد
+No recently played games	No recently played games	لا ألعاب حديثة
+Not enough memory to add Favorite	Not enough memory to add Favorite	الذاكرة غير كافية
+Not enough memory to load Favorites	Not enough memory to load Favorites	الذاكرة غير كافية
+Not enough memory to load play history	Not enough memory to load play history	الذاكرة غير كافية
+Not enough memory to record play history	Not enough memory to record play history	الذاكرة غير كافية
+Not enough memory to refresh ROM library	Not enough memory to refresh ROM library	الذاكرة غير كافية
+Not enough memory to save play history	Not enough memory to save play history	الذاكرة غير كافية
+Off	Off	إيقاف
+On	On	تشغيل
+Original aspect	Original aspect	الحجم الأصلي
+Overwrite	Overwrite	استبدال
+Overwrite slot %02d?	Overwrite slot %02d?	استبدال: خانة %02d?
+Physical buttons	Physical buttons	الأزرار
+Picture: %s	Picture: %s	الصورة: %s
+Play	Play	لعب
+Play/Pause	Play/Pause	تشغيل/إيقاف مؤقت
+Previous	Previous	السابق
+Previous game restarted after ROM error	Previous game restarted after ROM error	تعذر فتح هذه اللعبة
+Previous page	Previous page	السابق
+Previous slot	Previous slot	خانة -
+Q2 Now Playing	Q2 Now Playing	قيد التشغيل
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	الصوت غير متاح
+Q2 audio request timed out	Q2 audio request timed out	الصوت غير متاح
+Q2 music	Q2 music	موسيقى Q2
+Q2 music (on)	Q2 music (on)	موسيقى Q2 (تشغيل)
+Q2 music is selected	Q2 music is selected	موسيقى Q2
+ROM and save data deleted	ROM and save data deleted	تم حذف ROM
+ROM deleted. Saves kept	ROM deleted. Saves kept	تم حذف ROM
+ROM deleted. Some related files were kept	ROM deleted. Some related files were kept	تم حذف ROM
+ROM library	ROM library	المكتبة
+Recent	Recent	الأخيرة
+Red	Red	أحمر
+Refresh ROMs and covers	Refresh ROMs and covers	تحديث المكتبة
+Reset controls	Reset controls	إعادة ضبط التحكم
+Resume	Resume	استئناف
+Return	Return	رجوع
+Right	Right	اليمين
+Save	Save	حفظ
+Save data will be kept.	Save data will be kept.	سيبقى الحفظ
+Save state	Save state	حفظ الحالة
+Save state unreadable. Started normally.	Save state unreadable. Started normally.	تعذر التحميل
+Save states	Save states	حالات الحفظ
+Saved	Saved	تم الحفظ
+Saved to slot %02d	Saved to slot %02d	تم الحفظ: خانة %02d
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	استخدم العجلة والمركز أو المس
+Shake	Shake	هز
+Sharp Bilinear	Sharp Bilinear	حاد
+Size +	Size +	الحجم +
+Size -	Size -	الحجم -
+Slot %02d of %d	Slot %02d of %d	خانة %02d / %d
+Sort: %s	Sort: %s	%s
+Speed: %dx	Speed: %dx	السرعة: %dx
+Stretch to fill	Stretch to fill	تمديد للملء
+Swipe down to browse your games.	Swipe down to browse your games.	اسحب لأسفل لرؤية ألعابك
+Switching output...	Switching output...	جار التبديل...
+System	System	النظام
+Tap a game's heart to add it here.	Tap a game's heart to add it here.	المس قلب اللعبة لإضافتها هنا
+This also removes its EEPROM save and states.	This also removes its EEPROM save and states.	سيحذف الحفظ والحالات أيضا
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	سيتم استبدال الحالة المحفوظة
+This slot is empty	This slot is empty	خانة فارغة
+Title (A-Z)	Title (A-Z)	العنوان (A-Z)
+Touch button	Touch button	أزرار اللمس
+Touch buttons	Touch buttons	أزرار اللمس
+Unassigned	Unassigned	غير معين
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	سيضيع التقدم غير المحفوظ
+Up	Up	أعلى
+Use the wheel and Centre, or tap an option.	Use the wheel and Centre, or tap an option.	استخدم العجلة والمركز أو المس
+Waiting for Q2 audio. You can exit if it does not respond.	Waiting for Q2 audio. You can exit if it does not respond.	جار التبديل...
+[ ] Also delete save data	[ ] Also delete save data	[ ] احذف الحفظ أيضا
+[x] Also delete save data	[x] Also delete save data	[x] احذف الحفظ أيضا

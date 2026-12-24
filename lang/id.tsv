@@ -1,0 +1,161 @@
+# Bahasa Indonesia
+  (current)	  (current)	  (*)
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  opasitas %d%%
+%s: %s	%s: %s	%s: %s
+Assign action	Assign action	Tetapkan aksi
+Audio	Audio	Suara
+Back	Back	Kembali
+Back to emulator menu	Back to emulator menu	Kembali
+Blue	Blue	Biru
+Browse	Browse	Jelajah
+Cancel	Cancel	Batal
+Centre	Centre	Tengah
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	Pilih fungsi tombol
+Choose next overlay	Choose next overlay	Tombol berikutnya
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	Pilih tombol yang tampil saat main
+Close this game before deleting it	Close this game before deleting it	Tutup game ini dulu
+Confirm deletion	Confirm deletion	Hapus ROM?
+Continue to confirmation	Continue to confirmation	Lanjutkan
+Copy .min ROMs to .emuhub/ROMs/pokemini.	Copy .min ROMs to .emuhub/ROMs/pokemini.	Salin game ke: .emuhub/ROMs/pokemini
+Could not delete the ROM	Could not delete the ROM	Gagal menghapus
+Could not enable Q2 music on the card	Could not enable Q2 music on the card	Suara tidak tersedia
+Could not load slot %02d	Could not load slot %02d	Gagal memuat: slot %02d
+Could not open Q2 Now Playing	Could not open Q2 Now Playing	Suara tidak tersedia
+Could not open game audio	Could not open game audio	Suara tidak tersedia
+Could not open this ROM	Could not open this ROM	Game tidak dapat dibuka
+Could not preserve the current game	Could not preserve the current game	Gagal menyimpan
+Could not request Q2 audio	Could not request Q2 audio	Suara tidak tersedia
+Could not restore game audio on the card	Could not restore game audio on the card	Suara tidak tersedia
+Could not save Favorites	Could not save Favorites	Gagal menyimpan
+Could not save app settings	Could not save app settings	Gagal menyimpan
+Could not save control layout	Could not save control layout	Gagal menyimpan
+Could not save slot %02d	Could not save slot %02d	Gagal menyimpan: slot %02d
+Could not set force-close shortcut	Could not set force-close shortcut	Gagal menyimpan
+Could not write in-game save	Could not write in-game save	Gagal menyimpan
+Crop to fill	Crop to fill	Potong penuh
+Default	Default	Bawaan
+Default controls restored	Default controls restored	Kontrol diatur ulang
+Delete ROM	Delete ROM	Hapus ROM
+Delete ROM and save data	Delete ROM and save data	Hapus ROM + status tersimpan
+Delete ROM only	Delete ROM only	Hapus ROM
+Delete ROM?	Delete ROM?	Hapus ROM?
+Display and controls	Display and controls	Layar dan kontrol
+Done	Done	Selesai
+Down	Down	Bawah
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	Seret tombol atau pilih opsi
+Empty slot	Empty slot	Slot kosong
+Emulator Menu	Emulator Menu	Menu
+Exit	Exit	Keluar
+Exit PokeMini, back out of Games, then reopen it	Exit PokeMini, back out of Games, then reopen it	Tutup lalu buka lagi aplikasi
+Exit to Q2-Pod	Exit to Q2-Pod	Keluar ke Q2 Pod
+Fade +	Fade +	Opas. +
+Fade -	Fade -	Opas. -
+Fast-forward: Off	Fast-forward: Off	Maju cepat: Mati
+Fast-forward: On	Fast-forward: On	Maju cepat: Nyala
+Favorites	Favorites	Favorit
+Filter: LCD dot matrix	Filter: LCD dot matrix	Filter: LCD
+Filter: Nearest	Filter: Nearest	Filter: Nearest
+Filter: Sharp Bilinear	Filter: Sharp Bilinear	Filter: Tajam
+Force close: Hold Return + Centre	Force close: Hold Return + Centre	Tutup paksa: Tahan Kembali + Tengah
+Force close: Off	Force close: Off	Tutup paksa: Mati
+Game audio	Game audio	Suara game
+Game audio (on)	Game audio (on)	Suara game (nyala)
+Game audio is selected	Game audio is selected	Suara game
+Game volume +	Game volume +	Suara game +
+Game volume -	Game volume -	Suara game -
+Game volume: %d%%	Game volume: %d%%	Suara game: %d%%
+Green	Green	Hijau
+Integer Scale	Integer Scale	Skala bulat
+LCD dot matrix	LCD dot matrix	LCD
+LCD palette: %s	LCD palette: %s	Palet: %s
+Last played	Last played	Baru dimainkan
+Launch: Resume latest save state	Launch: Resume latest save state	Lanjut simpanan terakhir
+Launch: Start normally	Launch: Start normally	Mulai normal
+Left	Left	Kiri
+Library options	Library options	Pustaka
+Library settings and games	Library settings and games	Pengaturan
+Library: Cover Flow	Library: Cover Flow	Pustaka: Cover Flow
+Library: List view	Library: List view	Pustaka: Daftar
+Load	Load	Muat status
+Load slot %02d?	Load slot %02d?	Muat status: %02d?
+Load state	Load state	Muat status
+Loaded slot %02d	Loaded slot %02d	Dimuat: slot %02d
+Loading...	Loading...	Memuat...
+Menu	Menu	Menu
+Monochrome	Monochrome	Monokrom
+Move, resize, or fade buttons	Move, resize, or fade buttons	Pindahkan tombol
+Nearest	Nearest	Nearest
+Next	Next	Berikutnya
+Next page	Next page	Berikutnya
+Next slot	Next slot	Slot +
+No favorites yet	No favorites yet	Belum ada favorit
+No recently played games	No recently played games	Belum ada game terbaru
+Not enough memory to add Favorite	Not enough memory to add Favorite	Memori tidak cukup
+Not enough memory to load Favorites	Not enough memory to load Favorites	Memori tidak cukup
+Not enough memory to load play history	Not enough memory to load play history	Memori tidak cukup
+Not enough memory to record play history	Not enough memory to record play history	Memori tidak cukup
+Not enough memory to refresh ROM library	Not enough memory to refresh ROM library	Memori tidak cukup
+Not enough memory to save play history	Not enough memory to save play history	Memori tidak cukup
+Off	Off	Mati
+On	On	Nyala
+Original aspect	Original aspect	Ukuran asli
+Overwrite	Overwrite	Timpa
+Overwrite slot %02d?	Overwrite slot %02d?	Timpa: slot %02d?
+Physical buttons	Physical buttons	Tombol
+Picture: %s	Picture: %s	Gambar: %s
+Play	Play	Main
+Play/Pause	Play/Pause	Putar/Jeda
+Previous	Previous	Sebelumnya
+Previous game restarted after ROM error	Previous game restarted after ROM error	Game tidak dapat dibuka
+Previous page	Previous page	Sebelumnya
+Previous slot	Previous slot	Slot -
+Q2 Now Playing	Q2 Now Playing	Sedang diputar
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	Suara tidak tersedia
+Q2 audio request timed out	Q2 audio request timed out	Suara tidak tersedia
+Q2 music	Q2 music	Musik Q2
+Q2 music (on)	Q2 music (on)	Musik Q2 (nyala)
+Q2 music is selected	Q2 music is selected	Musik Q2
+ROM and save data deleted	ROM and save data deleted	ROM dihapus
+ROM deleted. Saves kept	ROM deleted. Saves kept	ROM dihapus
+ROM deleted. Some related files were kept	ROM deleted. Some related files were kept	ROM dihapus
+ROM library	ROM library	Pustaka
+Recent	Recent	Terbaru
+Red	Red	Merah
+Refresh ROMs and covers	Refresh ROMs and covers	Segarkan pustaka
+Reset controls	Reset controls	Atur ulang kontrol
+Resume	Resume	Lanjutkan
+Return	Return	Kembali
+Right	Right	Kanan
+Save	Save	Simpan
+Save data will be kept.	Save data will be kept.	Simpanan tetap ada
+Save state	Save state	Simpan status
+Save state unreadable. Started normally.	Save state unreadable. Started normally.	Gagal memuat
+Save states	Save states	Status tersimpan
+Saved	Saved	Tersimpan
+Saved to slot %02d	Saved to slot %02d	Tersimpan: slot %02d
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	Pakai roda dan Tengah, atau ketuk
+Shake	Shake	Guncang
+Sharp Bilinear	Sharp Bilinear	Tajam
+Size +	Size +	Ukuran +
+Size -	Size -	Ukuran -
+Slot %02d of %d	Slot %02d of %d	Slot %02d / %d
+Sort: %s	Sort: %s	%s
+Speed: %dx	Speed: %dx	Kecepatan: %dx
+Stretch to fill	Stretch to fill	Regang penuh
+Swipe down to browse your games.	Swipe down to browse your games.	Geser ke bawah untuk melihat game
+Switching output...	Switching output...	Beralih...
+System	System	Sistem
+Tap a game's heart to add it here.	Tap a game's heart to add it here.	Ketuk hati game untuk menambahkan
+This also removes its EEPROM save and states.	This also removes its EEPROM save and states.	Simpanan juga akan dihapus
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	Status tersimpan akan diganti
+This slot is empty	This slot is empty	Slot kosong
+Title (A-Z)	Title (A-Z)	Judul (A-Z)
+Touch button	Touch button	Tombol sentuh
+Touch buttons	Touch buttons	Tombol sentuh
+Unassigned	Unassigned	Belum ditetapkan
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	Kemajuan yang belum disimpan hilang
+Up	Up	Atas
+Use the wheel and Centre, or tap an option.	Use the wheel and Centre, or tap an option.	Pakai roda dan Tengah, atau ketuk
+Waiting for Q2 audio. You can exit if it does not respond.	Waiting for Q2 audio. You can exit if it does not respond.	Beralih...
+[ ] Also delete save data	[ ] Also delete save data	[ ] Hapus simpanan juga
+[x] Also delete save data	[x] Also delete save data	[x] Hapus simpanan juga

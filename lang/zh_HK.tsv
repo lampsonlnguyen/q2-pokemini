@@ -1,0 +1,161 @@
+# 繁體中文
+  (current)	  (current)	  (*)
+%s  %d px  %d%% opacity	%s  %d px  %d%% opacity	%s  %d px  不透明度 %d%%
+%s: %s	%s: %s	%s: %s
+Assign action	Assign action	指定功能
+Audio	Audio	聲音
+Back	Back	返回
+Back to emulator menu	Back to emulator menu	返回
+Blue	Blue	藍色
+Browse	Browse	瀏覽
+Cancel	Cancel	取消
+Centre	Centre	中鍵
+Choose a button to change its gameplay action.	Choose a button to change its gameplay action.	選擇按鍵的功能
+Choose next overlay	Choose next overlay	下一個按鍵
+Choose which overlays appear during gameplay.	Choose which overlays appear during gameplay.	選擇遊戲中顯示的按鍵
+Close this game before deleting it	Close this game before deleting it	請先關閉此遊戲
+Confirm deletion	Confirm deletion	刪除 ROM?
+Continue to confirmation	Continue to confirmation	繼續
+Copy .min ROMs to .emuhub/ROMs/pokemini.	Copy .min ROMs to .emuhub/ROMs/pokemini.	將遊戲複製到: .emuhub/ROMs/pokemini
+Could not delete the ROM	Could not delete the ROM	無法刪除
+Could not enable Q2 music on the card	Could not enable Q2 music on the card	聲音無法使用
+Could not load slot %02d	Could not load slot %02d	無法讀取: 存檔位 %02d
+Could not open Q2 Now Playing	Could not open Q2 Now Playing	聲音無法使用
+Could not open game audio	Could not open game audio	聲音無法使用
+Could not open this ROM	Could not open this ROM	無法開啟此遊戲
+Could not preserve the current game	Could not preserve the current game	無法儲存
+Could not request Q2 audio	Could not request Q2 audio	聲音無法使用
+Could not restore game audio on the card	Could not restore game audio on the card	聲音無法使用
+Could not save Favorites	Could not save Favorites	無法儲存
+Could not save app settings	Could not save app settings	無法儲存
+Could not save control layout	Could not save control layout	無法儲存
+Could not save slot %02d	Could not save slot %02d	無法儲存: 存檔位 %02d
+Could not set force-close shortcut	Could not set force-close shortcut	無法儲存
+Could not write in-game save	Could not write in-game save	無法儲存
+Crop to fill	Crop to fill	裁剪填滿
+Default	Default	預設
+Default controls restored	Default controls restored	操作已重設
+Delete ROM	Delete ROM	刪除 ROM
+Delete ROM and save data	Delete ROM and save data	刪除 ROM + 即時存檔
+Delete ROM only	Delete ROM only	刪除 ROM
+Delete ROM?	Delete ROM?	刪除 ROM?
+Display and controls	Display and controls	顯示與操作
+Done	Done	完成
+Down	Down	下
+Drag an overlay or choose an action.	Drag an overlay or choose an action.	拖曳按鍵或選擇選項
+Empty slot	Empty slot	空存檔位
+Emulator Menu	Emulator Menu	選單
+Exit	Exit	退出
+Exit PokeMini, back out of Games, then reopen it	Exit PokeMini, back out of Games, then reopen it	請關閉後重新開啟應用程式
+Exit to Q2-Pod	Exit to Q2-Pod	退出到 Q2 Pod
+Fade +	Fade +	濃度 +
+Fade -	Fade -	濃度 -
+Fast-forward: Off	Fast-forward: Off	快轉: 常亮
+Fast-forward: On	Fast-forward: On	快轉: 開啟
+Favorites	Favorites	我的最愛
+Filter: LCD dot matrix	Filter: LCD dot matrix	濾鏡: LCD
+Filter: Nearest	Filter: Nearest	濾鏡: Nearest
+Filter: Sharp Bilinear	Filter: Sharp Bilinear	濾鏡: 銳利
+Force close: Hold Return + Centre	Force close: Hold Return + Centre	強制關閉: 長按返回 + 中鍵
+Force close: Off	Force close: Off	強制關閉: 常亮
+Game audio	Game audio	遊戲聲音
+Game audio (on)	Game audio (on)	遊戲聲音 (開啟)
+Game audio is selected	Game audio is selected	遊戲聲音
+Game volume +	Game volume +	遊戲聲音 +
+Game volume -	Game volume -	遊戲聲音 -
+Game volume: %d%%	Game volume: %d%%	遊戲聲音: %d%%
+Green	Green	綠色
+Integer Scale	Integer Scale	整數縮放
+LCD dot matrix	LCD dot matrix	LCD
+LCD palette: %s	LCD palette: %s	調色盤: %s
+Last played	Last played	最近玩過
+Launch: Resume latest save state	Launch: Resume latest save state	繼續上次存檔
+Launch: Start normally	Launch: Start normally	正常啟動
+Left	Left	左聲道
+Library options	Library options	曲庫
+Library settings and games	Library settings and games	設置
+Library: Cover Flow	Library: Cover Flow	曲庫: Cover Flow
+Library: List view	Library: List view	曲庫: 清單
+Load	Load	讀取進度
+Load slot %02d?	Load slot %02d?	讀取進度: %02d?
+Load state	Load state	讀取進度
+Loaded slot %02d	Loaded slot %02d	已讀取: 存檔位 %02d
+Loading...	Loading...	正在載入...
+Menu	Menu	選單
+Monochrome	Monochrome	單色
+Move, resize, or fade buttons	Move, resize, or fade buttons	移動或縮放按鍵
+Nearest	Nearest	Nearest
+Next	Next	下一步
+Next page	Next page	下一步
+Next slot	Next slot	存檔位 +
+No favorites yet	No favorites yet	尚未有收藏
+No recently played games	No recently played games	沒有最近玩過的遊戲
+Not enough memory to add Favorite	Not enough memory to add Favorite	記憶體不足
+Not enough memory to load Favorites	Not enough memory to load Favorites	記憶體不足
+Not enough memory to load play history	Not enough memory to load play history	記憶體不足
+Not enough memory to record play history	Not enough memory to record play history	記憶體不足
+Not enough memory to refresh ROM library	Not enough memory to refresh ROM library	記憶體不足
+Not enough memory to save play history	Not enough memory to save play history	記憶體不足
+Off	Off	常亮
+On	On	開啟
+Original aspect	Original aspect	原始比例
+Overwrite	Overwrite	覆寫
+Overwrite slot %02d?	Overwrite slot %02d?	覆寫: 存檔位 %02d?
+Physical buttons	Physical buttons	按鍵
+Picture: %s	Picture: %s	畫面: %s
+Play	Play	開始
+Play/Pause	Play/Pause	播放/暫停
+Previous	Previous	上一頁
+Previous game restarted after ROM error	Previous game restarted after ROM error	無法開啟此遊戲
+Previous page	Previous page	上一頁
+Previous slot	Previous slot	存檔位 -
+Q2 Now Playing	Q2 Now Playing	正在播放
+Q2 audio controls are unavailable	Q2 audio controls are unavailable	聲音無法使用
+Q2 audio request timed out	Q2 audio request timed out	聲音無法使用
+Q2 music	Q2 music	Q2 音樂
+Q2 music (on)	Q2 music (on)	Q2 音樂 (開啟)
+Q2 music is selected	Q2 music is selected	Q2 音樂
+ROM and save data deleted	ROM and save data deleted	ROM 已刪除
+ROM deleted. Saves kept	ROM deleted. Saves kept	ROM 已刪除
+ROM deleted. Some related files were kept	ROM deleted. Some related files were kept	ROM 已刪除
+ROM library	ROM library	曲庫
+Recent	Recent	最近播放
+Red	Red	紅色
+Refresh ROMs and covers	Refresh ROMs and covers	重新整理遊戲庫
+Reset controls	Reset controls	重設操作
+Resume	Resume	繼續
+Return	Return	返回鍵
+Right	Right	右聲道
+Save	Save	儲存
+Save data will be kept.	Save data will be kept.	存檔會保留
+Save state	Save state	儲存進度
+Save state unreadable. Started normally.	Save state unreadable. Started normally.	無法讀取
+Save states	Save states	即時存檔
+Saved	Saved	已儲存
+Saved to slot %02d	Saved to slot %02d	已儲存: 存檔位 %02d
+Scroll to highlight. Press Centre to select.	Scroll to highlight. Press Centre to select.	使用滾輪和中鍵，或輕觸
+Shake	Shake	搖晃
+Sharp Bilinear	Sharp Bilinear	銳利
+Size +	Size +	大小 +
+Size -	Size -	大小 -
+Slot %02d of %d	Slot %02d of %d	存檔位 %02d / %d
+Sort: %s	Sort: %s	%s
+Speed: %dx	Speed: %dx	速度: %dx
+Stretch to fill	Stretch to fill	拉伸填滿
+Swipe down to browse your games.	Swipe down to browse your games.	向下掃查看遊戲
+Switching output...	Switching output...	正在切換...
+System	System	系統
+Tap a game's heart to add it here.	Tap a game's heart to add it here.	輕觸遊戲的愛心即可加入
+This also removes its EEPROM save and states.	This also removes its EEPROM save and states.	存檔亦會被刪除
+This replaces the saved state in that slot.	This replaces the saved state in that slot.	已有進度將被取代
+This slot is empty	This slot is empty	空存檔位
+Title (A-Z)	Title (A-Z)	名稱 (A-Z)
+Touch button	Touch button	觸控按鍵
+Touch buttons	Touch buttons	觸控按鍵
+Unassigned	Unassigned	未指定
+Unsaved progress in this session will be lost.	Unsaved progress in this session will be lost.	未儲存的進度將遺失
+Up	Up	上
+Use the wheel and Centre, or tap an option.	Use the wheel and Centre, or tap an option.	使用滾輪和中鍵，或輕觸
+Waiting for Q2 audio. You can exit if it does not respond.	Waiting for Q2 audio. You can exit if it does not respond.	正在切換...
+[ ] Also delete save data	[ ] Also delete save data	[ ] 同時刪除存檔
+[x] Also delete save data	[x] Also delete save data	[x] 同時刪除存檔
